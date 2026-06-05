@@ -165,7 +165,7 @@ export default async function BlogPostPage({ params }) {
             dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
           />
 
-          <article className="w-full px-4 md:px-12 lg:px-28 py-12 max-w-[1920px] mx-auto">
+          <article className="w-full px-4 md:px-12 lg:px-28 pt-12 pb-32 max-w-[1920px] mx-auto">
             {/* Top nav row: back button + breadcrumb */}
             <div className="flex items-center gap-3 mb-8">
               <Link
