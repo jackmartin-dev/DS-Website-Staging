@@ -1,0 +1,187 @@
+"use client";
+
+import React from "react";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Autoplay, Pagination } from "swiper/modules";
+import Link from "next/link";
+import { MdArrowOutward } from "react-icons/md";
+
+// Import Swiper styles
+
+const testData = [
+  {
+    name: "Los Angeles",
+    desgination: "– SaaS Founder",
+    link: "/locations/mobile-app-development-california",
+    review: (
+      <>
+        “Dignite Studios helped us launch 3 months faster than expected. Their communication easily makes them the top <Link className="text-[#F15C20]"  href="/locations/mobile-app-development-california">mobile app developers California</Link> has to offer.”
+      </>
+    ),
+  },
+  {
+    name: "San Diego",
+    desgination: "– E-Commerce CEO",
+    link: "/locations/mobile-app-development-california",
+    review: (
+      <>
+        “Our ROI jumped significantly within the first quarter. The team understood our goals instantly.”
+      </>
+    ),
+  },
+  {
+    name: "San Francisco",
+    desgination: "– Healthcare Startup",
+    link: "/locations/mobile-app-development-california",
+    review: (
+      <>
+        “Professional and incredibly efficient. Their ability to deliver a smooth user experience was impressive.”
+      </>
+    ),
+  },
+  {
+    name: "Silicon Valley",
+    desgination: "– Fintech Product Lead",
+    link: "/locations/mobile-app-development-california",
+    review: (
+      <>
+        “If you need the best <Link href="/locations/mobile-app-development-california">mobile app developers in California</Link>, this is where you go.”
+      </>
+    ),
+  },
+];
+
+const Testimonials = ({ header, header2, para, test: customTest , button }) => {
+  const testimonials = customTest || testData;
+
+  return (
+    <div className="w-full grid grid-cols-1 justify-start items-start  py-20 relative z-20">
+      <div className="flex relative z-20 w-[90%] md:w-[55%] flex-col text-center mx-auto items-center">
+        <h2 className="text-4xl leading-10 tracking-tighter md:text-7xl font-bold ">
+          {header}
+          <span className="text-[#F15C20]"> {header2}</span>{" "}
+        </h2>
+        <p className="text-lg my-6 dark:text-white text-[#0C0C0C]">{para}</p>
+      </div>
+
+      <div className="w-full py-12 px-4 md:px-0">
+        <Swiper
+          modules={[Autoplay, Pagination]}
+          centeredSlides={true}
+          slidesPerView={1}
+          spaceBetween={30}
+          draggable
+          loop={true}
+          loopedSlides={testimonials.length * 3}
+          loopAdditionalSlides={testimonials.length}
+          pagination={{ clickable: true, dynamicBullets: true }}
+          autoplay={{
+            delay: 3000,
+            disableOnInteraction: false,
+          }}
+          breakpoints={{
+            640: {
+              slidesPerView: 3,
+            },
+            1024: {
+              slidesPerView: 3,
+            },
+            1280: {
+              slidesPerView: 4,
+            },
+            1536: {
+              slidesPerView: 5,
+            },
+            1920: {
+              slidesPerView: 6,
+            },
+          }}
+          className="!overflow-visible testimonial-swiper !pb-14"
+          onSwiper={(swiper) => {
+            swiper.autoplay.start();
+          }}
+        >
+          {[...testimonials, ...testimonials, ...testimonials].map(
+            (item, index) => (
+              <SwiperSlide
+                key={index}
+                className="!flex !justify-center !items-center py-10 !overflow-visible"
+              >
+                {({ isActive }) => (
+                  <div
+                    className={`relative w-[258px] h-[295px] group rounded-[30px] shadow-2xl transition-all duration-500 ease-in-out ${
+                      isActive
+                        ? "scale-110 z-30 opacity-100"
+                        : "scale-90 opacity-40 z-10"
+                    }`}
+                  >
+                    {/* Orange rotating background - Tilted when active */}
+                    <div
+                      className={`absolute top-0 left-0 w-full h-full bg-[#F15C20] rounded-[30px] transition-all ease-in-out duration-500 z-0 ${
+                        isActive ? "rotate-12" : "rotate-0"
+                      }`}
+                    />
+
+                    {/* White background card */}
+                    <div className="absolute top-0 left-0 w-[258px] h-[295px] rounded-[30px] bg-white shadow-md z-10" />
+
+                    {/* Content wrapper */}
+                    <div className="relative z-20 flex flex-col items-center justify-start h-full p-6 text-black">
+                      {/* Quote Image */}
+                      <img
+                        src="/location/mobile-california/quote.webp"
+                        alt="quote"
+                        className="absolute -top-8 left-1/2 -translate-x-1/2 z-20 w-16"
+                      />
+
+                      {/* Text content */}
+                      <div className="my-10 text-center">
+                        <img
+                          src="/location/mobile-california/rev.webp"
+                          alt="review stars"
+                          className="mx-auto mb-2"
+                        />
+                        {item.link ? (
+                          <Link href={item.link} className="text-[#F15C20] hover:underline">
+                            <h4 className="text-base font-bold">{item.name}</h4>
+                          </Link>
+                        ) : (
+                          <h4 className="text-base font-bold">{item.name}</h4>
+                        )}
+                        <p className="text-xs text-gray-600">
+                          {item.designation}
+                        </p>
+                      </div>
+
+                      <p className="text-xs text-center line-clamp-4 px-2 [&_a]:text-[#F15C20] [&_a]:underline">
+                        {item.review}
+                      </p>
+                    </div>
+                  </div>
+                )}
+              </SwiperSlide>
+            ),
+          )}
+        </Swiper>
+      </div>
+
+      <style jsx global>{`
+        .testimonial-swiper .swiper-pagination-bullet-active {
+          background: #f15c20 !important;
+        }
+      `}</style>
+      {button && (
+        <Link href={"/contact-us"} className="flex items-center group justify-center  mt-4">
+          <button className="bg-[#F15C20] group-hover:bg-white group-hover:border group-hover:border-[#F15C20] group-hover:text-[#F15C20] text-white text-[14px] leading-[160%] px-6 py-[14px] rounded-full font-medium transition-colors">
+            {button} 
+          </button>
+          <button className="bg-[#F15C20] group-hover:bg-white group-hover:border group-hover:border-[#F15C20] group-hover:text-[#F15C20] text-white w-[52px] h-[52px] rounded-full flex items-center justify-center transition-colors text-xl">
+            <MdArrowOutward />
+          </button>
+        </Link>
+      )}
+    </div>
+  );
+};
+
+export default Testimonials;
