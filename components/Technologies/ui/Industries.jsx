@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Swiper, SwiperSlide, useSwiper } from "swiper/react";
@@ -131,14 +132,14 @@ const Industries = ({ VALUE_PROPOSITION, header, header2, para, button }) => {
                   }}
                   className="relative z-50 bg-[linear-gradient(152.14deg,_#FFAA88_-78.52%,_#FFFFFF_63.9%)] rounded-b-[25px] h-[300px] rounded-t-xl  -mb-10   shadow-[#ffc2a9]"
                 >
-                  {/* <img src='/location/mobile-california/img.webp' alt="Industries Img" className='absolute' /> */}
-                  <img
-                    src={`/location/mobile-california/${icons[originalIndex].icon}`}
-                    alt={value.title || "image"}
-                    className={`object-contain select-none bg-[#fdddd0] m-4 pointer-events-none ${
-                      isActive && "shadow-2xl"
-                    }`}
-                  />
+                  {/* <Image src='/location/mobile-california/img.webp' alt="Industries Img" className='absolute'  width={379} height={388} /> */}
+                    <Image
+                                     src={`/location/mobile-california/${icons[originalIndex].icon}`}
+                                     alt={value.title || "image"}
+                                     className={`object-contain select-none bg-[#fdddd0] m-4 pointer-events-none ${
+                                       isActive && "shadow-2xl"
+                                     }`}
+                                    width={50} height={50} />
 
                   {isActive && (
                     <img
@@ -161,7 +162,7 @@ const Industries = ({ VALUE_PROPOSITION, header, header2, para, button }) => {
                   className={`relative bottom-0 rounded-b-[14px] left-[50%] overflow-hidden translate-x-[-50%] pt-14 py-4 bg-[#FFC2A9] w-full mx-auto  text-center`}
                 >
                   <div
-                    className={`absolute bottom-0 -right-4 rounded-r-[14px] overflow-hidden h-[90px] bg-gradient-to-l from-[#FD6214] via-[#CF3E2F] to-[#B1182B] transition-all duration-500 ease-linear ${
+                    className={`absolute bottom-0 -right-4 rounded-r-[14px] overflow-hidden h-[90px] bg-gradient-to-l from-[#FD6214] via-[#CF3E2F] to-[#B1182B] transition duration-500 ease-linear ${
                       isActive
                         ? "w-[120%] rounded-l-full "
                         : "w-[0] rounded-l-full"

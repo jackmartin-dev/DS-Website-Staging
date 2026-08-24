@@ -11,6 +11,7 @@ import "react-phone-input-2/lib/style.css";
 import { usePathname } from "next/navigation";
 import useDeviceType from "@/components/global/DeviceTypeFunction";
 import Link from "next/link";
+import Image from "next/image";
 
 const Navbar = dynamic(() => import("@/components/global/Navbar"), { ssr: true });
 const Sidebar = dynamic(() => import("@/components/global/Sidebar"), { ssr: false });
@@ -177,7 +178,7 @@ const GlobalLayout = ({ page }) => {
   };
   return (
     <div
-      className="w-full transition-all relative overflow-hidden  duration-700"
+      className="w-full transition relative  duration-700"
       style={{
         background: palette?.background,
         color: palette?.color,
@@ -191,33 +192,32 @@ const GlobalLayout = ({ page }) => {
         <div className="pt-20" />
         <div
           onClick={handleCloseModal}
-          className={`screen-form ${showModal ? "show" : "hide"}`}
+          className={`screen-form ${showModal ? "show" : "hide"} max-md:!p-4`}
         >
           <form
             onSubmit={handleSubmit}
             ref={formRef}
-            className="container-form"
+            className="container-form max-md:!transform-none max-md:!h-auto max-md:!max-h-[90vh] max-md:!w-[95%] sm:max-md:!w-[450px] relative"
             id="popup-form"
           >
+            <span onClick={() => setShowModal(false)} className="close_icon z-[1000] cursor-pointer max-md:!top-[-12px] max-md:!right-[-5px]">
+              <RxCross2 />
+            </span>
             <div className="side-promo">
-              <img
-                width={400}
-                height={540}
+              <Image
+                width={540}
+                height={650}
                 src="/form-img.webp"
                 alt="popup form image"
                 title="popup form image"
-                className="object-fill"
+                className="object-cover w-full h-full"
               />
             </div>
-            <div className="main-promo overflow-y-auto hide-scrollbar">
-              <div className="promo2 text-center  ">
-                <h2 className="text-3xl   capitalize font-extrabold">Get a Free Expert App Consultation  <span className="text-[#F15C20]">Before You Leave</span></h2>
-              
+            <div className="main-promo overflow-y-auto hide-scrollbar max-md:!h-auto max-md:!max-h-[90vh] max-md:!p-6 max-md:!rounded-[24px]">
+              <div className="promo2 text-center mb-3">
+                <h2 className="text-[22px] leading-tight sm:text-3xl capitalize font-extrabold">Get a Free Expert App Consultation <span className="text-[#F15C20]">Before You Leave</span></h2>
               </div>
               {error && <ContactUsAlert />}
-              <span onClick={() => setShowModal(false)} className="close_icon">
-                <RxCross2 />
-              </span>
               {/* <span className="hidden">Name:</span>{" "}
               <input type="text" name="name" className="hidden" />
               <input
@@ -234,7 +234,7 @@ const GlobalLayout = ({ page }) => {
                 className="hidden"
               /> */}
               <div className="input_field">
-                <label className="label_field">Name</label>
+                <label htmlFor="name" className="label_field">Name</label>
                 <button type="button" className="input_flex">
                   <span className="input_span">
                     <FaUser
@@ -260,7 +260,7 @@ const GlobalLayout = ({ page }) => {
                 )}
               </div>
               <div className="input_field">
-                <label className="label_field">Email Address</label>
+                <label htmlFor="email" className="label_field">Email Address</label>
                 <button type="button" className="input_flex">
                   <span className="input_span">
                     <MdMail
@@ -286,7 +286,7 @@ const GlobalLayout = ({ page }) => {
                 )}
               </div>
               <div className="input_field">
-                <label className="label_field">Phone Number 231</label>
+                <label htmlFor="phone" className="label_field">Phone Number</label>
                 <button type="button" className="input_flex">
                   {/* <span className="input_span">
                     <BsTelephoneFill
@@ -346,7 +346,7 @@ const GlobalLayout = ({ page }) => {
                 )}
               </div>
               <div className="input_field">
-                <label className="label_field">Message</label>
+                <label htmlFor="message" className="label_field">Message</label>
                 <button type="button" className="input_flex2">
                   <textarea
                     type="text"
@@ -378,7 +378,7 @@ const GlobalLayout = ({ page }) => {
                       className="mt-1 text-base accent-[#F15C20]"
                     />
                     <p className="text-xs text-gray-500 leading-tight">
-                      {isTermsExpanded ? (
+                      
                         <>
                           By checking this box, I consent to receive SMS
                           messages from Dignite Studios at the phone number I
@@ -400,28 +400,8 @@ const GlobalLayout = ({ page }) => {
                             Privacy Policy
                           </Link>{" "}
                           for more details.
-                          <button
-                            type="button"
-                            onClick={() => setIsTermsExpanded(false)}
-                            className="text-orange-500 font-bold ml-1"
-                          >
-                            Show Less
-                          </button>
-                        </>
-                      ) : (
-                        <>
-                          By checking this box, I consent to receive SMS
-                          messages from Dignite Studios at the phone number I
-                          provided{" "}
-                          <button
-                            type="button"
-                            onClick={() => setIsTermsExpanded(true)}
-                            className="text-orange-500 font-bold ml-1 outline-none"
-                          >
-                            ...
-                          </button>
-                        </>
-                      )}
+                       </>
+                     
                     </p>
                   </label>
                 </div>
@@ -439,8 +419,9 @@ const GlobalLayout = ({ page }) => {
           </form>
         </div>
 
-        {page}
-
+        <div className="w-full min-h-screen">
+          {page}
+        </div>
         <Footer />
         {/* <FixedSocials /> */}
       </div>

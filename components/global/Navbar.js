@@ -2,6 +2,7 @@
 import React, { useContext, useState, useRef } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
+import Image from "next/image";
 import { GlobalContext } from "@/context/GlobalContext";
 import { IoIosArrowDown } from "react-icons/io";
 import { usePathname, useRouter } from "next/navigation";
@@ -218,10 +219,10 @@ const Navbar = ({ setIsOpen }) => {
         image: "/eco-r.webp",
         items: [
           [
-              "Shopify Migration Services",
-              "/ecommerce/shopify-migration-services",
+            "Shopify Migration Services",
+            "/ecommerce/shopify-migration-services",
           ],
-      
+
         ],
       },
     ],
@@ -230,7 +231,7 @@ const Navbar = ({ setIsOpen }) => {
         image: "/com-r.webp",
         items: [
           ["About Us", "/about-us"],
-          ["Blog", "/blogs"],
+          ["Blog", "/blog"],
         ],
       },
     ],
@@ -241,18 +242,19 @@ const Navbar = ({ setIsOpen }) => {
       {/* Main Navigation */}
       <nav className="px-4 md:px-12 bg-transparent lg:px-28 xl:px-[120px] 2xl:px-48 h-20 flex items-center justify-between w-screen relative z-[60]">
         <Link aria-label="logo" href="/" className="h-auto">
-          <img
+          <Image
             alt="Dignite Studios Logo"
-            width={120}
-            height={70}
-            src={pathname === "/" ? "/logo-dark.webp" : "/logo.webp"}
-            className="h-[70px] w-[120px] object-contain"
+            width={140}
+            height={80}
+            src={pathname === "/" || pathname === "/case-studies/epic-rides" || pathname === "/case-studies/right-away" ? "/logo-dark.webp" : "/logo.webp"}
+            className="w-[120px] md:w-[140px] h-auto object-contain"
+            priority
           />
         </Link>
 
         <div
           className="w-auto mx-auto hidden lg:flex justify-start items-center h-full lg:gap-6 xl:gap-8"
-          style={{ color: pathname === "/" ? "#ffffff" : palette?.color }}
+          style={{ color: pathname === "/" || pathname === "/case-studies/epic-rides" || pathname === "/case-studies/right-away" ? "#ffffff" : palette?.color }}
         >
           <Link
             href="/"
@@ -269,9 +271,8 @@ const Navbar = ({ setIsOpen }) => {
               className="relative h-full flex items-center"
             >
               <button
-                className={`group text-[14px] gap-2 font-medium flex items-center bg-transparent outline-none transition-colors duration-200 h-full ${
-                  activeDropdown === item.key ? "text-[#F15C20]" : ""
-                }`}
+                className={`group text-[14px] gap-2 font-medium flex items-center bg-transparent outline-none transition-colors duration-200 h-full ${activeDropdown === item.key ? "text-[#F15C20]" : ""
+                  }`}
               >
                 <span>{item.name}</span>
                 <IoIosArrowDown
@@ -296,11 +297,13 @@ const Navbar = ({ setIsOpen }) => {
           >
             Get a Free Quote
           </Link>
-          <button onClick={() => setIsOpen(true)} className="flex lg:hidden">
-            <img
+          <button onClick={() => setIsOpen(true)} className="flex lg:hidden" aria-label="Open menu">
+            <Image
               src={pathname === "/" ? "/menu-dark.webp" : "/hamburger.webp"}
               alt="menu"
-              className="h-4"
+              width={24}
+              height={16}
+              className="h-4 w-auto"
             />
           </button>
         </div>
@@ -315,14 +318,13 @@ const Navbar = ({ setIsOpen }) => {
           variants={dropdownVariants}
           onMouseEnter={() => handleMouseEnter(menuItem.key)}
           onMouseLeave={handleMouseLeave}
-          className={`w-full min-h-[200px] px-20 pb-20 pt-10 z-50 hidden lg:flex gap-8 xl:gap-20 items-center absolute top-20 left-0 backdrop-blur-md shadow-xl border-t border-white/10 ${
-            pathname === "/" ? "bg-black text-white" : "bg-white text-black"
-          }`}
+          className={`w-full min-h-[200px] px-20 pb-20 pt-10 z-50 hidden lg:flex gap-8 xl:gap-20 items-center absolute top-20 left-0 backdrop-blur-md shadow-xl border-t border-white/10 ${pathname === "/" ? "bg-black text-white" : "bg-white text-black"
+            }`}
         >
           <div className="flex-1">
             <div className="flex items-center gap-20">
               <span className="text-xl text-[#F15C20] gap-1 font-bold mb-6 flex items-center capitalize">
-                {menuItem.name} 
+                {menuItem.name}
                 <svg width="10" height="12" viewBox="0 0 10 12" fill="none">
                   <path d="M9.30451 0L0 11.4938H9.30451V0Z" fill="#F15C20" />
                 </svg>
@@ -349,9 +351,11 @@ const Navbar = ({ setIsOpen }) => {
 
           {dropdownData[menuItem.key]?.[0]?.image && (
             <div className="w-[250px] flex-shrink-0">
-              <img
+              <Image
                 src={dropdownData[menuItem.key][0].image}
                 alt={menuItem.name}
+                width={250}
+                height={150}
                 className="w-full h-auto object-cover rounded-lg"
               />
             </div>

@@ -63,7 +63,7 @@ const services = [
     description: (
       <>
         Our engineers focus on performance and device-level optimization by
-        following professional <Link href="/services/native-app-development-services" className="underline">native mobile app development</Link> standards for
+        following professional <Link href="/services/native-app-development" className="underline">native mobile app development</Link> standards for
         complex business applications.
       </>
     ),
@@ -86,7 +86,7 @@ const services = [
     title: "Maintenance & Consulting",
     description: (
       <>
-        From strategy to long-term scaling, our team provides expert <Link href="/services/mobile-app-consulting-services" className="underline">mobile app
+        From strategy to long-term scaling, our team provides expert <Link href="/services/mobile-app-consultation" className="underline">mobile app
         development consulting</Link> through testing, updates, and post-launch
         performance improvements.
       </>
@@ -297,7 +297,7 @@ From developers and designers to project managers, our team also works closely t
         }
         ctaBtn={"Let’s Talk About Your Idea"}
         cta={
-          <div className="bg-transparent  overflow-hidden hover:scale-105 z-50 absolute text-white   opacity-100  transition-all ease-linear  w-[80%] -bottom-[420px] rounded-2xl left-[50%] translate-x-[-50%]  from-[#f15b20] to-[#FF8F62]">
+          <div className="bg-transparent  overflow-hidden hover:scale-105 z-50 absolute text-white   opacity-100  transition ease-linear  w-[80%] -bottom-[420px] rounded-2xl left-[50%] translate-x-[-50%]  from-[#f15b20] to-[#FF8F62]">
             <div className="relative  overflow-hidden">
               <img
                 src="/location/mobile-chicago/b-cta.webp"

@@ -90,7 +90,7 @@ const InfluentialNavbar = ({ setIsOpen }) => {
       {showDropdown && (
         <div
           onMouseLeave={() => setShowDropdown(false)}
-          className={`w-[100%] min-h-[369px] p-6 z-20 text-md transition-all duration-150 hidden lg:flex gap-2 justify-center lg:gap-x-8 xl:gap-x-20 pt-10 items-start absolute top-20 left-1/2 transform -translate-x-1/2  ${
+          className={`w-[100%] min-h-[369px] p-6 z-20 text-md transition duration-150 hidden lg:flex gap-2 justify-center lg:gap-x-8 xl:gap-x-20 pt-10 items-start absolute top-20 left-1/2 transform -translate-x-1/2  ${
             theme == "dark" ? "shadow-xl" : "shadow-xl"
           } -right-24`}
           style={{ background: palette?.background, color: palette?.color }}
@@ -100,49 +100,49 @@ const InfluentialNavbar = ({ setIsOpen }) => {
               Development
             </h5>
             <Link
-              href={"/services/mobile-app-development-services"}
+              href={"/services/mobile-app-development"}
               className={`hover:text-[#F15C20] cursor-pointer text-start flex items-center gap-2`}
             >
               <GoDotFill className="w-[11px] h-[11px] text-[#F15C20]" /> Mobile
               App Development Services
             </Link>
             <Link
-              href={"/services/android-app-development-services"}
+              href={"/services/android-app-development"}
               className={`hover:text-[#F15C20] cursor-pointer text-start flex items-center gap-2`}
             >
               <GoDotFill className="w-[11px] h-[11px] text-[#F15C20]" /> Android
               App Development Services
             </Link>
             <Link
-              href={"/services/ios-app-development-services"}
+              href={"/services/ios-app-development"}
               className={`hover:text-[#F15C20] cursor-pointer text-start flex items-center gap-2`}
             >
               <GoDotFill className="w-[11px] h-[11px] text-[#F15C20]" /> iOS App
               Development Services
             </Link>
             <Link
-              href={"/services/native-app-development-services"}
+              href={"/services/native-app-development"}
               className={`hover:text-[#F15C20] cursor-pointer text-start flex items-center gap-2`}
             >
               <GoDotFill className="w-[11px] h-[11px] text-[#F15C20]" /> Native
               App Development Services
             </Link>
             <Link
-              href={"/services/web-application-development-services"}
+              href={"/services/web-app-development"}
               className={`hover:text-[#F15C20] cursor-pointer text-start flex items-center gap-2`}
             >
               <GoDotFill className="w-[11px] h-[11px] text-[#F15C20]" /> Web App
               Development Services
             </Link>
             <Link
-              href={"/services/pwa-development-services"}
+              href={"/services/progressive-web-app-development"}
               className={`hover:text-[#F15C20] cursor-pointer text-start flex items-center gap-2`}
             >
               <GoDotFill className="w-[11px] h-[11px] text-[#F15C20]" />
               PWA Development Services
             </Link>
             <Link
-              href={"/services/hire-mobile-app-developers"}
+              href={"/services/hire-mobile-application-developers"}
               className={`hover:text-[#F15C20] cursor-pointer text-start flex items-center gap-2`}
             >
               <GoDotFill className="w-[11px] h-[11px] text-[#F15C20]" />
@@ -150,14 +150,14 @@ const InfluentialNavbar = ({ setIsOpen }) => {
             </Link>
 
             <Link
-              href={"/services/hire-android-app-developers"}
+              href={"/services/hire-android-application-developers"}
               className={`hover:text-[#F15C20] cursor-pointer text-start flex items-center gap-2`}
             >
               <GoDotFill className="w-[11px] h-[11px] text-[#F15C20]" />
               Hire Android App Developers
             </Link>
             <Link
-              href={"/services/hire-ios-app-developers"}
+              href={"/services/hire-ios-application-developers"}
               className={`hover:text-[#F15C20] cursor-pointer text-start flex items-center gap-2`}
             >
               <GoDotFill className="w-[11px] h-[11px] text-[#F15C20]" />
@@ -185,7 +185,7 @@ const InfluentialNavbar = ({ setIsOpen }) => {
               Mobile App Support & Maintenance Services
             </Link>
             <Link
-              href={"/services/mobile-app-consulting-services"}
+              href={"/services/mobile-app-consultation"}
               className={`hover:text-[#F15C20] cursor-pointer text-start flex items-center gap-2`}
             >
               <GoDotFill className="w-[11px] h-[11px] text-[#F15C20]" /> Mobile
@@ -211,14 +211,14 @@ const InfluentialNavbar = ({ setIsOpen }) => {
               Mobile App Design Services
             </Link>
             <Link
-              href={"/services/android-mobile-app-design-services"}
+              href={"/services/android-app-development"}
               className={`hover:text-[#F15C20] cursor-pointer text-start flex items-center gap-2`}
             >
               <GoDotFill className="w-[11px] h-[11px] text-[#F15C20]" /> Android
               App Design Services
             </Link>
             <Link
-              href={"/services/ios-app-design-services"}
+              href={"/services/ios-app-development"}
               className={`hover:text-[#F15C20] cursor-pointer text-start flex items-center gap-2`}
             >
               <GoDotFill className="w-[11px] h-[11px] text-[#F15C20]" />
@@ -235,10 +235,10 @@ const InfluentialNavbar = ({ setIsOpen }) => {
           onClick={() => setTheme(theme == "dark" ? "light" : "dark")}
           className={`${
             theme == "light" ? "bg-[#00ACFF]/[0.18]" : "bg-[#A9A1D7]/[0.18]"
-          } rounded-full transition-all duration-300 w-[50px] lg:w-[70px] h-[30px] lg:h-[37.5px] p-[4px] flex justify-start items-center`}
+          } rounded-full transition duration-300 w-[50px] lg:w-[70px] h-[30px] lg:h-[37.5px] p-[4px] flex justify-start items-center`}
         >
           <span
-            className={`h-6 w-6 lg:h-8 lg:w-8 text-xl text-white transition-all duration-300 rounded-full flex items-center justify-center ${
+            className={`h-6 w-6 lg:h-8 lg:w-8 text-xl text-white transition duration-300 rounded-full flex items-center justify-center ${
               theme == "light"
                 ? "translate-x-0 bg-[#00ACFF]"
                 : "translate-x-[calc(100%-28%)] lg:translate-x-[calc(100%-3%)] bg-[#342A6D]"

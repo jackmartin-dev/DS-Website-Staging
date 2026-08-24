@@ -48,12 +48,12 @@ const DigniteKnackSkills = () => {
             <p className="text-lg font-normal mt-4">
               Over the past several years there has been a significant increase
               in the usage of smartphones, where people typically have become
-              more dependent on technology. Here, Dignite’s dedicated <Link href="/services/mobile-app-development-services" className="text-[#F15C20]">software
-              development team</Link> provides the top benefits of <Link href="/services/native-app-development-services" className="text-[#F15C20]">native applications</Link>
-              to bestow absolute <Link href="/services/mobile-app-development-services" className="text-[#F15C20]">mobile app solutions</Link> for <Link href="/services/ios-app-development-services" className="text-[#F15C20]">iOS</Link> and <Link href="/services/android-app-development-services" className="text-[#F15C20]">Android</Link>
+              more dependent on technology. Here, Dignite’s dedicated <Link href="/services/mobile-app-development" className="text-[#F15C20]">software
+              development team</Link> provides the top benefits of <Link href="/services/native-app-development" className="text-[#F15C20]">native applications</Link>
+              to bestow absolute <Link href="/services/mobile-app-development" className="text-[#F15C20]">mobile app solutions</Link> for <Link href="/services/ios-app-development" className="text-[#F15C20]">iOS</Link> and <Link href="/services/android-app-development" className="text-[#F15C20]">Android</Link>
               platforms. We offer services to expedite small and large
-              enterprises for <Link href="/services/native-app-development-services" className="text-[#F15C20]">native mobile applications</Link> and non-native apps.
-              Our user-centric <Link href="/services/native-app-development-services" className="text-[#F15C20]">native applications</Link> will skyrocket your business
+              enterprises for <Link href="/services/native-app-development" className="text-[#F15C20]">native mobile applications</Link> and non-native apps.
+              Our user-centric <Link href="/services/native-app-development" className="text-[#F15C20]">native applications</Link> will skyrocket your business
               to the next level with our thriving ideas and best practices.
             </p>
           </div>
@@ -75,8 +75,8 @@ const DigniteKnackSkills = () => {
                   className={`h-[320px] lg:h-[380px] xl:h-[310px] 2xl:h-[340px] w-full lg:w-[380px] rounded-[18px]
                    p-6 flex flex-col items-start gap-0 text-start group  ${
                      theme === "dark"
-                       ? "bg-[#1c1c1c] hover:bg-[#F15C20] text-white transition-all duration-200"
-                       : "bg-[#FAFAFA] hover:bg-[#F15C20] text-white transition-all duration-200"
+                       ? "bg-[#1c1c1c] hover:bg-[#F15C20] text-white transition duration-200"
+                       : "bg-[#FAFAFA] hover:bg-[#F15C20] text-white transition duration-200"
                    }`}
                 >
                   {/* <h3 className="text-[#B8B8B8] text-[20px] md:text-[40px] font-bold">

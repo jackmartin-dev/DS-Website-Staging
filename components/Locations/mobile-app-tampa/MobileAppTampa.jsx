@@ -30,7 +30,7 @@ const services = [
         development companies in Tampa, we build apps that work smoothly on
         iPhones. Our{" "}
         <Link
-          href="/services/ios-app-development-services"
+          href="/services/ios-app-development"
           className="underline "
         >
           iOS app development
@@ -48,7 +48,7 @@ const services = [
       <>
         For Android, we handle full{" "}
         <Link
-          href="/services/android-app-development-services"
+          href="/services/android-app-development"
           className="underline "
         >
           Android app development
@@ -67,7 +67,7 @@ const services = [
       <>
         Looking for faster delivery and cost efficiency? You need{" "}
         <Link
-          href="/services/hybrid-app-development-services"
+          href="/services/hybrid-app-development"
           className="underline "
         >
           cross-platform app development
@@ -85,14 +85,14 @@ const services = [
       <>
         When you want full control, our{" "}
         <Link
-          href="/services/native-app-development-services"
+          href="/services/native-app-development"
           className="underline "
         >
           native app development services
         </Link>{" "}
         are the best choice. As a native mobile app development company, we
         build custom native apps and{" "}
-        <Link href="/services/pwa-development-services" className="underline ">
+        <Link href="/services/progressive-web-app-development" className="underline ">
           PWAs
         </Link>{" "}
         that scale with you.
@@ -114,14 +114,14 @@ const services = [
         </Link>
         , including{" "}
         <Link
-          href="/services/ios-app-design-services"
+          href="/services/ios-app-development"
           className="underline "
         >
           iOS app design services
         </Link>{" "}
         and{" "}
         <Link
-          href="/services/android-mobile-app-design-services"
+          href="/services/android-app-development"
           className="underline "
         >
           Android app design services
@@ -139,7 +139,7 @@ const services = [
         We don't disappear after launch. From MVP development and post-launch
         support to QA testing and{" "}
         <Link
-          href="/services/mobile-app-consulting-services"
+          href="/services/mobile-app-consultation"
           className="underline "
         >
           mobile app consulting services
@@ -348,7 +348,7 @@ The Tampa-based team is ready to guide you through every step of the build, to i
         }
         ctaBtn={"Schedule Your Consultation Now"}
         cta={
-          <div className="bg-transparent overflow-hidden text-white hover:scale-105 z-50 absolute opacity-100 shadow-[#F15C2033] transition-all  w-[80%] -bottom-[420px] rounded-2xl left-[50%] translate-x-[-50%]  ">
+          <div className="bg-transparent overflow-hidden text-white hover:scale-105 z-50 absolute opacity-100 shadow-[#F15C2033] transition  w-[80%] -bottom-[420px] rounded-2xl left-[50%] translate-x-[-50%]  ">
             <div className="relative" >
             <img src="/location/mobile-tampa/b-cta.webp" className="w-full rounded-b-2xl bottom-3 relative bg-cover" alt="lggg" />
             <div className="md:w-[45%] absolute top-[45%] left-[10%]  -translate-y-1/2 mx-auto pb-8  space-y-4 flex flex-col items-start ">
@@ -377,7 +377,7 @@ The Tampa-based team is ready to guide you through every step of the build, to i
            Finding expert app development services in Tampa is tiring and sometimes misleading but we're not here to make misleading promises; we are here to work as a partner with you. When it comes to working with founders, product teams, and
             growing businesses, our{" "}
             <Link
-              href={"/services/hire-mobile-app-developers"}
+              href={"/services/hire-mobile-application-developers"}
               className="underline"
             >
               {" "}

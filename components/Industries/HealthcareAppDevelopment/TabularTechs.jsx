@@ -100,7 +100,7 @@ const TabularTechs = () => {
             <button
               key={cat}
               onClick={() => setActiveTab(cat)}
-              className={`px-4 md:px-8 py-2.5 rounded-full text-sm font-bold transition-all duration-300 ${
+              className={`px-4 md:px-8 py-2.5 rounded-full text-sm font-bold transition duration-300 ${
                 activeTab === cat
                   ? "bg-[#F15C20] text-white shadow-[0_0_20px_rgba(241,92,32,0.4)]"
                   : "text-gray-400 hover:text-black"
@@ -168,8 +168,8 @@ const TechCard = ({ tech }) => {
     >
       <div className="w-full h-full relative bg-white rounded-lg p-8 flex flex-col items-center justify-center border border-[#F15C20]/20">
         <div className="w-24 h-24 bg-[#F15C20] rounded-full flex items-center justify-center text-6xl text-white mb-6 shadow-lg">
-          {tech.icon}
-        </div>
+            {React.cloneElement(tech.icon, { "aria-label": tech.name || "technology icon", title: tech.name || "technology icon" })}
+          </div>
         <h3 className="text-lg font-medium text-[#212121] uppercase tracking-tight text-center">
           {tech.name}
         </h3>

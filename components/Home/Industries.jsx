@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Swiper, SwiperSlide, useSwiper } from "swiper/react";
@@ -43,16 +44,22 @@ const icons = [
     icon: "health.webp",
   },
   {
-    icon: "fin.webp",
+    icon: "ecom.webp",
   },
   {
-    icon: "ecom.webp",
+    icon: "state.webp",
+  },
+  {
+    icon: "date.webp",
   },
   {
     icon: "edu.webp",
   },
   {
-    icon: "state.webp",
+    icon: "edu.webp",
+  },
+  {
+    icon: "fin.webp",
   },
   {
     icon: "date.webp",
@@ -61,39 +68,36 @@ const icons = [
 
 const VALUE_PROPOSITION = [
   {
-    title: "Real Estate Industry",
-    desc: "We build apps that simplify property listings, enable virtual tours, and provide efficient lead management.",
+    title: "Healthcare",
+    desc: "Healthcare apps help patients and providers through features such as appointment scheduling, virtual consultations, patient communication and access to medical information.",
   },
   {
     title: "Ecommerce",
-    desc: (
-      <>
-        Providing{" "}
-        <Link
-          className="text-orange-600"
-          href="/ecommerce/ecommerce-app-development"
-        >
-          ecommerce mobile app development services
-        </Link>{" "}
-        that help startups boost sales through seamless shopping experiences.
-      </>
-    ),
+    desc: "Ecommerce apps make shopping more convenient by allowing customers to discover products, manage their carts, place orders, and track purchases from their mobile devices.",
   },
   {
-    title: "Health & Fitness",
-    desc: "We are a trusted startup app development company that builds apps to track wellness goals, workouts, and overall fitness.",
+    title: "Real Estate",
+    desc: "Real estate applications simplify property discovery by helping buyers and renters search listings, explore property details, contact agents, and manage enquiries from one platform.",
+  },
+  {
+    title: "Food Delivery",
+    desc: "Food delivery apps connect customers, restaurants, and delivery teams in one streamlined system, making ordering, payment, order tracking, and fulfillment easier to manage.",
   },
   {
     title: "Travel",
-    desc: "Dignite Studios is known for building travel apps that simplify bookings and deliver smooth experiences across mobile and web platforms.",
+    desc: "Travel apps bring planning and trip management into one place, allowing users to handle bookings, access itineraries, and organize important travel information throughout their journey.",
   },
   {
-    title: "Food and Delivery",
-    desc: "We build apps for restaurants and delivery services that enhance ordering, payments, and customer engagement.",
+    title: "Education",
+    desc: "Education apps support flexible learning through online classes, course materials, communication tools, assignments, and collaboration between students and educators.",
   },
   {
-    title: "Matchmaking and Dating",
-    desc: "We create secure, interactive dating apps designed to scale with growth, built by a trusted startup app development company.",
+    title: "FinTech",
+    desc: "FinTech applications bring financial activities into a single digital experience, supporting services such as payments, banking, budgeting, account management, and financial tracking.",
+  },
+  {
+    title: "Social Networking",
+    desc: "Social networking apps create digital spaces where users can communicate, share content, discover communities, and interact with others through engaging experiences.",
   },
 ];
 
@@ -112,13 +116,10 @@ const Industries = ({ header, header2, para }) => {
     <div className="w-full grid grid-cols-1  justify-start items-start  ">
       <div className="flex relative z-20  w-[90%] md:w-[78%] flex-col text-center mx-auto items-center">
         <h2 className="text-4xl leading-[40px] md:leading[1.1] tracking-tighter md:text-7xl font-bold ">
-          Powering Startups Across Top{" "}
-          <span className="text-[#F15C20]">Industries</span>{" "}
+          Industry Specific Mobile App Development Solutions
         </h2>
         <p className="text-sm md:text-lg my-6 dark:text-white md:w-[60%] mx-auto text-[#0C0C0C]">
-          As the best mobile app development agency for startups, we create
-          industry-focused apps that help businesses engage users and deliver
-          measurable results across sectors.
+          Different industries come with different users, workflows, regulations, business models, and challenges. So, being a app development company we adapts each application's features and user experience according to the specific demands of your industry instead of forcing your business into a one size fits all solution.
         </p>
       </div>
       <div className="w-full overflow-hidden">
@@ -167,18 +168,18 @@ const Industries = ({ header, header2, para }) => {
                   }}
                   className="relative z-50 bg-[linear-gradient(152.14deg,_#FFAA88_-78.52%,_#FFFFFF_63.9%)] rounded-b-[25px] h-[300px] rounded-t-xl  -mb-10   shadow-[#ffc2a9]"
                 >
-                  {/* <img src='/location/mobile-california/img.webp' alt="Industries Img" className='absolute' /> */}
-                  <img
+                  {/* <Image src='/location/mobile-california/img.webp' alt="Industries Img" className='absolute'  width={379} height={388} /> */}
+                  <Image
                     src={`/location/mobile-california/${icons[originalIndex].icon}`}
                     alt={value.title || "image"}
                     className={`object-contain select-none bg-[#fdddd0] m-4 pointer-events-none ${
                       isActive && "shadow-2xl"
                     }`}
-                  />
+                   width={50} height={50} />
 
                   {isActive && (
-                    <img
-                      src="/location/mask.webp"
+                    <Image
+                      src="/location/mask.webp" width={216} height={183}
                       alt="web design mask overlay"
                       className="absolute -top-10 -left-16 z-10 rounded-t-xl pointer-events-none"
                     />
@@ -200,7 +201,7 @@ const Industries = ({ header, header2, para }) => {
                   className={`relative bottom-0 rounded-b-[14px] left-[50%] overflow-hidden translate-x-[-50%] pt-14 py-4 bg-[#FFC2A9] w-full mx-auto  text-center`}
                 >
                   <div
-                    className={`absolute bottom-0 -right-4 rounded-r-[14px] overflow-hidden h-[90px] bg-gradient-to-l from-[#FD6214] via-[#CF3E2F] to-[#B1182B] transition-all duration-500 ease-linear ${
+                    className={`absolute bottom-0 -right-4 rounded-r-[14px] overflow-hidden h-[90px] bg-gradient-to-l from-[#FD6214] via-[#CF3E2F] to-[#B1182B] transition duration-500 ease-linear ${
                       isActive
                         ? "w-[120%] rounded-l-full "
                         : "w-[0] rounded-l-full"

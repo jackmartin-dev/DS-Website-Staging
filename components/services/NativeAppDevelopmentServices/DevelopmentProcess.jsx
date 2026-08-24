@@ -20,11 +20,11 @@ const DevelopmentProcess = () => {
             Development <span className="text-[#F15C20]">Process</span>
           </h2>
           <p className="text-lg font-normal mt-4">
-            We create accelerated methodologies to revolutionize <Link href="/services/native-app-development-services" className="text-[#F15C20]">native mobile
+            We create accelerated methodologies to revolutionize <Link href="/services/native-app-development" className="text-[#F15C20]">native mobile
             app development processes</Link> for more competent and adequate solutions
-            for apps. With sterling <Link href="/services/native-app-development-services" className="text-[#F15C20]">native mobile app frameworks</Link> we build a
+            for apps. With sterling <Link href="/services/native-app-development" className="text-[#F15C20]">native mobile app frameworks</Link> we build a
             sleek and tranquil process to refine and make development quicker
-            for <Link href="/services/android-app-development-services" className="text-[#F15C20]">Android apps</Link> and <Link href="/services/ios-app-development-services" className="text-[#F15C20]">iOS devices</Link>.
+            for <Link href="/services/android-app-development" className="text-[#F15C20]">Android apps</Link> and <Link href="/services/ios-app-development" className="text-[#F15C20]">iOS devices</Link>.
           </p>
         </div>
         <div className="col-span-3 lg:col-span-1 flex justify-center items-center lg:justify-end">
@@ -36,11 +36,11 @@ const DevelopmentProcess = () => {
 
       <div className="w-full mt-6 lg:py-2 grid grid-cols-1 gap-2 lg:gap-0 md:grid-cols-2 xl:grid-cols-3 md:grid-rows-3 lg:grid-rows-2 xl:mt-10">
         <div
-          className={`group transition-all duration-300 border-[1px] ${
+          className={`group transition duration-300 border-[1px] ${
             theme == "dark" ? "border-[#393939]" : "border-[#e7e7e7]"
           } lg:border-0 rounded-3xl lg:rounded-none border-collapse flex flex-col ${
             theme == "dark" ? "border-[#1c1c1c]" : "border-gray-200"
-          } justify-start items-start gap-2 p-4 md:py-3 md:px-3 lg:p-8 hover:bg-[#F15C20] h-[320px] lg:border-b lg:border-r transition-all duration-150`}
+          } justify-start items-start gap-2 p-4 md:py-3 md:px-3 lg:p-8 hover:bg-[#F15C20] h-[320px] lg:border-b lg:border-r transition duration-150`}
         >
           <div className="w-full flex flex-col gap-2 md:gap-2 justify-start items-start">
             <p className="text-[40px] font-extrabold text-[#B4B4B499]">01</p>
@@ -60,7 +60,7 @@ const DevelopmentProcess = () => {
                   : "text-[#8f8f8f] group-hover:text-gray-200"
               }`}
             >
-              To build highly intuitive <Link href="/services/native-app-development-services" className="text-gray-200 group-hover:text-white">native mobile applications</Link> we conduct
+              To build highly intuitive <Link href="/services/native-app-development" className="text-gray-200 group-hover:text-white">native mobile applications</Link> we conduct
               in-depth market research for better in-app experiences and
               steadfast project flow.
             </p>
@@ -68,11 +68,11 @@ const DevelopmentProcess = () => {
         </div>
 
         <div
-          className={`group transition-all duration-300 border-[1px] ${
+          className={`group transition duration-300 border-[1px] ${
             theme == "dark" ? "border-[#393939]" : "border-[#e7e7e7]"
           } lg:border-0 rounded-3xl lg:rounded-none border-collapse flex flex-col ${
             theme == "dark" ? "border-[#1c1c1c]" : "border-gray-200"
-          } justify-start items-start gap-2 p-4 md:py-3 md:px-3 lg:p-8 hover:bg-[#F15C20] h-[320px] lg:border-b lg:border-r transition-all duration-150`}
+          } justify-start items-start gap-2 p-4 md:py-3 md:px-3 lg:p-8 hover:bg-[#F15C20] h-[320px] lg:border-b lg:border-r transition duration-150`}
         >
           <div className="w-full flex flex-col gap-2 md:gap-2 justify-start items-start">
             <p className="text-[40px] font-extrabold text-[#B4B4B499]">02</p>
@@ -92,7 +92,7 @@ const DevelopmentProcess = () => {
                   : "text-[#8f8f8f] group-hover:text-gray-200"
               }`}
             >
-              The top-notch <Link href="/services/android-app-development-services" className="text-gray-200 group-hover:text-white">Android</Link> and <Link href="/services/ios-app-development-services" className="text-gray-200 group-hover:text-white">iOS developers</Link> of Dignite Studios have
+              The top-notch <Link href="/services/android-app-development" className="text-gray-200 group-hover:text-white">Android</Link> and <Link href="/services/ios-app-development" className="text-gray-200 group-hover:text-white">iOS developers</Link> of Dignite Studios have
               accompanied many clients to create interactive{" "}
               <Link
                 href={"/services/mobile-app-development"}
@@ -106,11 +106,11 @@ const DevelopmentProcess = () => {
         </div>
 
         <div
-          className={`group transition-all duration-300 border-[1px] ${
+          className={`group transition duration-300 border-[1px] ${
             theme == "dark" ? "border-[#393939]" : "border-[#e7e7e7]"
           } lg:border-0 rounded-3xl lg:rounded-none border-collapse flex flex-col ${
             theme == "dark" ? "border-[#1c1c1c]" : "border-gray-200"
-          } justify-start items-start gap-2 p-4 md:py-3 md:px-3 lg:p-8 hover:bg-[#F15C20] h-[320px] lg:border-b transition-all duration-150`}
+          } justify-start items-start gap-2 p-4 md:py-3 md:px-3 lg:p-8 hover:bg-[#F15C20] h-[320px] lg:border-b transition duration-150`}
         >
           <div className="w-full flex flex-col gap-2 md:gap-2 justify-start items-start">
             <p className="text-[40px] font-extrabold text-[#B4B4B499]">03</p>
@@ -140,11 +140,11 @@ const DevelopmentProcess = () => {
         </div>
 
         <div
-          className={`group transition-all duration-300 border-[1px] ${
+          className={`group transition duration-300 border-[1px] ${
             theme == "dark" ? "border-[#393939]" : "border-[#e7e7e7]"
           } lg:border-0 rounded-3xl lg:rounded-none border-collapse flex flex-col ${
             theme == "dark" ? "border-[#1c1c1c]" : "border-gray-200"
-          } justify-start items-start gap-2 p-4 md:py-3 md:px-3 lg:p-8 hover:bg-[#F15C20] h-[320px] lg:border-r  transition-all duration-150`}
+          } justify-start items-start gap-2 p-4 md:py-3 md:px-3 lg:p-8 hover:bg-[#F15C20] h-[320px] lg:border-r  transition duration-150`}
         >
           <div className="w-full flex flex-col gap-2 md:gap-2 justify-start items-start">
             <p className="text-[40px] font-extrabold text-[#B4B4B499]">04</p>
@@ -172,11 +172,11 @@ const DevelopmentProcess = () => {
         </div>
 
         <div
-          className={`group transition-all duration-300 border-[1px] ${
+          className={`group transition duration-300 border-[1px] ${
             theme == "dark" ? "border-[#393939]" : "border-[#e7e7e7]"
           } lg:border-0 rounded-3xl lg:rounded-none border-collapse flex flex-col ${
             theme == "dark" ? "border-[#1c1c1c]" : "border-gray-200"
-          } justify-start items-start gap-2 p-4 md:py-3 md:px-3 lg:p-8 hover:bg-[#F15C20] h-[320px] lg:border-r transition-all duration-150`}
+          } justify-start items-start gap-2 p-4 md:py-3 md:px-3 lg:p-8 hover:bg-[#F15C20] h-[320px] lg:border-r transition duration-150`}
         >
           <div className="w-full flex flex-col gap-2 md:gap-2 justify-start items-start">
             <p className="text-[40px] font-extrabold text-[#B4B4B499]">05</p>
@@ -213,11 +213,11 @@ const DevelopmentProcess = () => {
         </div>
 
         <div
-          className={`group transition-all duration-300 border-[1px] ${
+          className={`group transition duration-300 border-[1px] ${
             theme == "dark" ? "border-[#393939]" : "border-[#e7e7e7]"
           } lg:border-0 rounded-3xl lg:rounded-none border-collapse flex flex-col ${
             theme == "dark" ? "border-[#1c1c1c]" : "border-gray-200"
-          } justify-start items-start gap-2 p-4 md:py-3 md:px-3 lg:p-8 hover:bg-[#F15C20] h-[320px] transition-all duration-150`}
+          } justify-start items-start gap-2 p-4 md:py-3 md:px-3 lg:p-8 hover:bg-[#F15C20] h-[320px] transition duration-150`}
         >
           <div className="w-full flex flex-col gap-2 md:gap-2 justify-start items-start">
             <p className="text-[40px] font-extrabold text-[#B4B4B499]">06</p>

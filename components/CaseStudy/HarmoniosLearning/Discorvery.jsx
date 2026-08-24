@@ -53,10 +53,10 @@ const Discorvery = () => {
         <div className="flex flex-wrap gap-3 font-semibold  justify-center items-center">
           {steps.map((s, idx) => (
             <div
-              className="rounded-[60px] text-black relative transition-all ease-linear hover:scale-105 bg-gradient-to-b from-[#CEA3D8] to-white md:w-[23%] w-[90%]  "
+              className="rounded-[60px] text-black relative transition ease-linear hover:scale-105 bg-gradient-to-b from-[#CEA3D8] to-white md:w-[23%] w-[90%]  "
               key={idx}
             >
-              <img src={`/hl${idx+1} alt="Overview - Hl${idx+1}".webp`} width={300} height={300} className="absolute" />
+              <img src={`/hl${idx+1}.webp`} width={300} height={300} className="absolute" />
               <div className="flex flex-col items-start   h-[400px] justify-between p-8">
                 <h2 className="text-xl flex items-center gap-3">
                   <svg

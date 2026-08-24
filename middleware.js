@@ -24,7 +24,7 @@ export function middleware(request) {
     { oldPath: "/get-quote", newPath: "/contact-us" },
     {
       oldPath: "/app-development",
-      newPath: "/services/mobile-app-development-services",
+      newPath: "/services/mobile-app-development",
     },
     {
       oldPath: "/web-designing",
@@ -44,7 +44,7 @@ export function middleware(request) {
     },
     {
       oldPath: "/services/hire-android-developers",
-      newPath: "/services/hire-android-app-developers",
+      newPath: "/services/hire-android-application-developers",
     },
     {
       oldPath: "/services/android-app-development-services",
@@ -52,7 +52,7 @@ export function middleware(request) {
     },
     {
       oldPath: "/services/andriod",
-      newPath: "/services/hire-android-app-developers",
+      newPath: "/services/hire-android-application-developers",
     },
     // New redirects
     { oldPath: "/_next/static/media/c9a5bc6a7c948fb0-s.p.woff2", newPath: "/" },
@@ -116,6 +116,7 @@ export function middleware(request) {
     },
     { oldPath: "/process", newPath: "/" },
     { oldPath: "/our-awards", newPath: "/" },
+    // { oldPath: "/blog", newPath: "/" }, // Temporarily disabled to allow access to the new blog page
     { oldPath: "/sales-marketing", newPath: "/" },
     {
       oldPath:
@@ -166,11 +167,11 @@ export function middleware(request) {
     // },
     {
       oldPath: "/web-development",
-      newPath: "/services/web-application-development-services",
+      newPath: "/services/web-app-development",
     },
     {
       oldPath: "/mobile-development",
-      newPath: "/services/mobile-app-development-services",
+      newPath: "/services/mobile-app-development",
     },
   ];
 

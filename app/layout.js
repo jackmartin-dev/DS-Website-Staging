@@ -5,27 +5,36 @@ import Script from "next/script";
 import DisplayIp from "@/components/global/DisplayIp";
 import AOSInit from "@/components/global/AosInit";
 
+export const metadata = {
+  icons: {
+    icon: "/favicon.ico",
+    shortcut: "/favicon.ico",
+    apple: "/favicon.ico",
+  },
+};
+
 const inter = Inter({ 
   subsets: ["latin"], 
-  display: "swap",
+  display: "block",
   preload: true,
   variable: '--font-inter',
 });
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className="overflow-x-hidden" suppressHydrationWarning>
       <head>
         <meta
           name="viewport"
           content="width=device-width, initial-scale=1"
         ></meta>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link rel="shortcut icon" href="/favicon.ico" />
+        <link rel="icon" href="/favicon.ico" sizes="any" />
+
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.google-analytics.com" />
       </head>
-      <body className={inter.className} suppressHydrationWarning>
+      <body className={`${inter.className} overflow-x-hidden`} suppressHydrationWarning>
         <noscript>
           <iframe
             src="https://www.googletagmanager.com/ns.html?id=GTM-WTVKC35B"
@@ -37,7 +46,7 @@ export default function RootLayout({ children }) {
         
         <Script
           id="gtm-script"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `
             (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -49,25 +58,25 @@ export default function RootLayout({ children }) {
         />
         <Script
           id="microsoft-clarity"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         >
           {`
             (function(c,l,a,r,i,t,y){
-              c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)}
+              c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
               t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
               y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-            })(window, document, "clarity", "script", "wimjrjzslf");
+            })(window, document, "clarity", "script", "xc303xsr4r");
           `}
         </Script>
  
         <Script
           id="ga-script"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           src="https://www.googletagmanager.com/gtag/js?id=G-0GWJVWYEKD"
         />
         <Script
           id="ga-init"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `
             window.dataLayer = window.dataLayer || [];
@@ -78,7 +87,7 @@ export default function RootLayout({ children }) {
         />
         
         <AOSInit />
-        <GlobalContextProvider>{children}</GlobalContextProvider>
+        <GlobalContextProvider><main id="main-content">{children}</main></GlobalContextProvider>
         
         <Script
           id="tawk-chat"
@@ -91,7 +100,6 @@ export default function RootLayout({ children }) {
               s1.async=true;
               s1.src='https://embed.tawk.to/664045f907f59932ab3e9a21/1htlh2m2o';
               s1.charset='UTF-8';
-              s1.setAttribute('crossorigin','*');
               s0.parentNode.insertBefore(s1,s0);
             })();`,
           }}

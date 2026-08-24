@@ -39,7 +39,7 @@ const TechStack = () => {
           <p className=" max-w-5xl relative z-50 mx-auto leading-relaxed text-base">
            <>
      The app was built using React Native for fast mobile performance or Flutter for unified development. The backend used Node.js or Laravel with PostgreSQL or MongoDB for data handling. Real-time messaging and bidding were implemented using socket.io or Firebase. Subscriptions were managed through Stripe and were built into the mobile payment options.
-This setup supported <Link href={"/services/android-app-development-services"} className="underline" > Android app development </Link> and <Link href={"/services/ios-app-development-services"} className="underline" > iOS app development </Link> services, with secure authentication via JWT or OAuth. 
+This setup supported <Link href={"/services/android-app-development"} className="underline" > Android app development </Link> and <Link href={"/services/ios-app-development"} className="underline" > iOS app development </Link> services, with secure authentication via JWT or OAuth. 
      </>
           </p>
         </motion.div>
@@ -65,7 +65,7 @@ This setup supported <Link href={"/services/android-app-development-services"} c
                >
                  <div className="relative z-50">
                    {/* Icon Container */}
-                   <div className="w-20 h-20 bg-white rounded-2xl shadow-xl shadow-[#64486D]/20 flex items-center justify-center transition-all duration-300 group-hover:shadow-[#64486D]/20 group-hover:shadow-xl">
+                   <div className="w-20 h-20 bg-white rounded-2xl shadow-xl shadow-[#64486D]/20 flex items-center justify-center transition duration-300 group-hover:shadow-[#64486D]/20 group-hover:shadow-xl">
                      <span className="text-4xl"><img src={tech.icon} alt="TechStack Tech"  /></span>
                    </div>
                    

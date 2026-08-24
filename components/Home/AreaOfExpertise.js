@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import { expertise } from "@/constants/areaofexpertise";
 import { GlobalContext } from "@/context/GlobalContext";
 import React, { useContext, useRef, useState } from "react";
@@ -40,7 +41,7 @@ const AreaOfExpertise = () => {
               <span className="text-[#F15C20] text-center text-xl font-semibold uppercase tracking-normal">
                 specialized
               </span>
-              <img src="/lines3.webp" className="w-[122px]" alt="lines3" />
+              <Image src="/lines3.webp" width={370} height={28} className="w-[122px]" alt="lines3" />
             </div>
             Area Of Expertise
           </h2>
@@ -61,8 +62,8 @@ const AreaOfExpertise = () => {
                   className={`h-[350px] lg:h-[340px] xl:h-[320px] rounded-[18px]
                    p-6 flex flex-col items-start gap-0 text-start group ${
                      theme === "dark"
-                       ? "bg-[#1c1c1c] hover:bg-[#F15C20] text-white transition-all duration-200"
-                       : "bg-[#FAFAFA] hover:bg-[#F15C20] text-white transition-all duration-200"
+                       ? "bg-[#1c1c1c] hover:bg-[#F15C20] text-white transition duration-200"
+                       : "bg-[#FAFAFA] hover:bg-[#F15C20] text-white transition duration-200"
                    }`}
                 >
                   <h3

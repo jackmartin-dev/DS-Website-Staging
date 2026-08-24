@@ -5,9 +5,9 @@ import React from "react";
 import RootLayout from "./layout";
 
 export const metadata = {
-  title: "Dignite Studios: Top Mobile App Development Company in US",
+  title: "Mobile App Development Company | From Idea to Launch",
   description:
-    "Software application to stand out among top mobile app development companies. Our agency fabricates mobile application process with effecent solution.",
+    "Dignite Studios helps businesses turn concepts into market-ready mobile apps with strategy, UI/UX, iOS, Android, and cross-platform development.",
   alternates: {
     canonical: 'https://www.dignitestudios.com/',
     languages: {
@@ -22,8 +22,8 @@ export const metadata = {
   openGraph: {
     type: 'website',
     siteName: 'Dignite Studios',
-    title: 'Top Mobile App Development Company | Dignite Studios',
-    description: 'Explore interactive user experience to transform your software application to stand out among top mobile app development companies. Our agency fabricates your mobile application process effectively with significant solution.',
+    title: 'Mobile App Development Company | From Idea to Launch',
+    description: 'Dignite Studios helps businesses turn concepts into market-ready mobile apps with strategy, UI/UX, iOS, Android, and cross-platform development.',
     url: 'https://www.dignitestudios.com/',
     images: [
       {
@@ -37,9 +37,9 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Top Mobile App Development Company | Dignite Studios',
+    title: 'Mobile App Development Company | From Idea to Launch',
     site: '@dignitestudios',
-    description: 'Explore interactive user experience to transform your software application to stand out among top mobile app development companies.',
+    description: 'Dignite Studios helps businesses turn concepts into market-ready mobile apps with strategy, UI/UX, iOS, Android, and cross-platform development.',
     images: [
       {
         url: 'https://www.dignitestudios.com/banner-cover-image-of-top-mobile-app-development-company.webp',
@@ -49,12 +49,24 @@ export const metadata = {
   },
   verification: {
     google: '94BB860CACBBFCA50505F40D3B4C33CC',
+    other: {
+      'msvalidate.01': '7FA830188E0D7174C6A460B4C8734D05',
+    },
   },
 };
 
 const Page = () => {
   return (
     <>
+      <Script async src="https://www.googletagmanager.com/gtag/js?id=G-YM0SJM65C3" />
+      <Script id="google-analytics">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-YM0SJM65C3');
+        `}
+      </Script>
 
       <GlobalLayout page={<HomePage />} />
 
@@ -274,7 +286,7 @@ const Page = () => {
           "position": 4,
           "name": "Mobile app consulting services | Dignite Studios",
           "description": "Explore professional mobile application consulting services with our expert agency to thrive your innovative application solutions. Here, you’ll experience modern mobile application development strategies to make your company bulge out.",
-          "url": "https://www.dignitestudios.com/services/mobile-app-consulting-services"
+          "url": "https://www.dignitestudios.com/services/mobile-app-consultation"
         },
         {
           "@type": "SiteNavigationElement",
@@ -288,7 +300,7 @@ const Page = () => {
           "position": 6,
           "name": "Mobile app development services | Dignite Studios",
           "description": "The first-class Android app development company Dignite Studios bestows the best international development mobile app standards so that the agency can fulfill custom application solutions and other mobile projects.",
-          "url": "https://www.dignitestudios.com/services/android-app-development-services"
+          "url": "https://www.dignitestudios.com/services/android-app-development"
         }
       ]
     }

@@ -58,11 +58,10 @@ const Impact = () => {
     <section className="w-full  px-4 md:px-12 lg:px-28 xl:px-[120px] 2xl:px-48 bg-white dark:bg-black">
       <div className="text-center max-w-4xl mx-auto mb-16">
         <h2 className="text-[40px] tracking-tighter md:text-7xl font-bold text-black dark:text-white leading-[1.1] mb-6">
-          Letting The Numbers <span className="text-[#F15C20]">Speak</span>
+          Dignite Studios Track Record
         </h2>
         <p className=" text-lg ">
-          We understand that you need a trusted startup app development company
-          that has actually delivered successful projects. So, here’s the stats:
+          The project numbers reflect the applications we've delivered, the industries we've supported and the experience we've gained across different types of digital products. Here’s a snapshot of the projects we have worked on as an experienced Mobile App Development Company.
         </p>
       </div>
 

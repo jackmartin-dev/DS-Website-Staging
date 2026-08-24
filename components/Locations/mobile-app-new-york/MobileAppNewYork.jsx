@@ -29,7 +29,7 @@ const services = [
         development companies in New York, we build apps that work smoothly on
         iPhones. Our{" "}
         <Link
-          href="/services/ios-app-development-services"
+          href="/services/ios-app-development"
           className="underline "
         >
           iOS app development
@@ -47,13 +47,13 @@ const services = [
       <>
         For Android, we handle full{" "}
         <Link
-          href="/services/android-app-development-services"
+          href="/services/android-app-development"
           className="underline "
         >
           Android app development
         </Link>{" "}
-        using Kotlin and Java. When we offer our <Link href="/services/android-app-development-services" className="text-[#F15C20] underline">Android app development
-        service</Link>, we make sure your app runs smoothly across Pixel, Samsung, and
+        using Kotlin and Java. When we offer our <Link href="/services/android-app-development" className="text-[#F15C20] underline">Android app development
+          service</Link>, we make sure your app runs smoothly across Pixel, Samsung, and
         OnePlus. The app would be free of weird bugs.
       </>
     ),
@@ -66,7 +66,7 @@ const services = [
       <>
         Looking for faster delivery and cost efficiency? You need{" "}
         <Link
-          href="/services/hybrid-app-development-services"
+          href="/services/hybrid-app-development"
           className="underline "
         >
           cross-platform app development
@@ -84,14 +84,14 @@ const services = [
       <>
         When you want full control, our{" "}
         <Link
-          href="/services/native-app-development-services"
+          href="/services/native-app-development"
           className="underline "
         >
           native app development services
         </Link>{" "}
         are the best choice. As a native mobile app development company, we
         build custom native apps and{" "}
-        <Link href="/services/pwa-development-services" className="underline ">
+        <Link href="/services/progressive-web-app-development" className="underline ">
           PWAs
         </Link>{" "}
         that scale with you.
@@ -129,14 +129,14 @@ const services = [
         </Link>
         , including{" "}
         <Link
-          href="https://www.dignitestudios.com/services/ios-app-design-services"
+          href="https://www.dignitestudios.com/services/ios-app-development"
           className="underline "
         >
           iOS app design services
         </Link>{" "}
         and{" "}
         <Link
-          href="/services/android-mobile-app-design-services"
+          href="/services/android-app-development"
           className="underline "
         >
           Android app design services
@@ -154,7 +154,7 @@ const services = [
         We don’t disappear after launch. From MVP development and post-launch
         support to QA testing and{" "}
         <Link
-          href="/services/mobile-app-consulting-services"
+          href="/services/mobile-app-consultation"
           className="underline "
         >
           mobile app consulting services
@@ -381,7 +381,7 @@ Including strategy, UI/UX design with agile development and deployment, we make 
         }
         ctaBtn={"Let’s Talk About Your Idea"}
         cta={
-          <div className=" h-[500px] hover:scale-105 z-50 absolute text-white  hover:shadow-[#f15b2071] opacity-100  transition-all ease-linear  w-[80%] -bottom-[420px] rounded-2xl left-[50%] translate-x-[-50%]  from-[#f15b20] to-[#FF8F62]">
+          <div className=" h-[500px] hover:scale-105 z-50 absolute text-white  hover:shadow-[#f15b2071] opacity-100  transition ease-linear  w-[80%] -bottom-[420px] rounded-2xl left-[50%] translate-x-[-50%]  from-[#f15b20] to-[#FF8F62]">
             <div className="relative">
               <img
                 src="/location/mobile-newyork/b-cta.webp"
@@ -423,7 +423,7 @@ Including strategy, UI/UX design with agile development and deployment, we make 
             York. When it comes to working with founders, product teams, and
             growing businesses, our{" "}
             <Link
-              href={"/services/hire-mobile-app-developers"}
+              href={"/services/hire-mobile-application-developers"}
               className="underline"
             >
               {" "}
@@ -465,7 +465,7 @@ Including strategy, UI/UX design with agile development and deployment, we make 
         }
         cards={BENEFITS}
       />
-      <SuccessStories header={"When Strategy Meets "} para={"Want to know how Dignite Studios works? Check out our case studies to see actual live projects, clever solutions, and apps we’ve built that actually make life easier for startups like yours."}  header2={"Execution"}/>
+      <SuccessStories header={"When Strategy Meets "} para={"Want to know how Dignite Studios works? Check out our case studies to see actual live projects, clever solutions, and apps we’ve built that actually make life easier for startups like yours."} header2={"Execution"} />
       <CTA />
       <TechAndTools header={"Tools, Technologies & Frameworks "} para={"Do you ever wonder what exactly makes some apps feel so smooth while others look like a mess? Our mobile app development services in New York make sure yours runs smoothly, every time."} />
 

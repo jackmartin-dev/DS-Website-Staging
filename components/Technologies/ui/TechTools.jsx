@@ -296,13 +296,13 @@ const TechCard = ({ tech }) => {
       onClick={() => tech.description && setIsFlipped(!isFlipped)}
     >
       <motion.div
-        className="w-full h-full relative preserve-3d transition-all duration-75"
+        className="w-full h-full relative preserve-3d transition duration-75"
         animate={{ rotateY: isFlipped ? 180 : 0 }}
       >
         {/* Front */}
         <div className="absolute inset-0 backface-hidden bg-[#F9F9F9] rounded-lg p-8 flex flex-col items-center justify-center border border-gray-100 shadow-sm">
           <div className="w-24 h-24 bg-[#F15C20] rounded-full flex items-center justify-center text-6xl text-white mb-6 shadow-lg">
-            {tech.icon}
+            {React.cloneElement(tech.icon, { "aria-label": tech.name || "technology icon", title: tech.name || "technology icon" })}
           </div>
           <h3 className="text-lg font-medium text-[#212121] uppercase tracking-tight">
             {tech.name}

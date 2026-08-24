@@ -1,100 +1,96 @@
-export const dynamic = "force-dynamic";
+import connectToDatabase from '@/lib/mongoose';
+import BlogPost from '@/models/BlogPost';
 
-import { connectDB } from "@/lib/db";
-import BlogPost from "@/lib/BlogPost";
-
-const WEBSITE_URL = "https://www.dignitestudios.com";
-
-const STATIC_PAGES = [
-  { url: "/", priority: 1.0, changeFrequency: "daily" },
-  { url: "/about-us", priority: 0.8 },
-  { url: "/contact-us", priority: 0.8 },
-  { url: "/faqs", priority: 0.8 },
-  { url: "/case-studies", priority: 0.8 },
-  { url: "/case-studies/harmonious-learning", priority: 0.8 },
-  { url: "/case-studies/bioyap", priority: 0.8 },
-  { url: "/case-studies/wing", priority: 0.8 },
-  { url: "/case-studies/home-hero", priority: 0.8 },
-  { url: "/case-studies/crew-roomz", priority: 0.8 },
-  { url: "/case-studies/games-4-fun", priority: 0.8 },
-  { url: "/blogs", priority: 0.9, changeFrequency: "daily" },
-  // Services
-  { url: "/services/mobile-app-development", priority: 0.8 },
-  { url: "/services/web-app-development", priority: 0.8 },
-  { url: "/services/progressive-web-app-development", priority: 0.8 },
-  { url: "/services/android-app-development", priority: 0.8 },
-  { url: "/services/ios-app-development", priority: 0.8 },
-  { url: "/services/native-app-development", priority: 0.8 },
-  { url: "/services/mobile-application-support-and-maintenance-services", priority: 0.8 },
-  { url: "/services/mobile-app-consultation", priority: 0.8 },
-  { url: "/services/hybrid-app-development", priority: 0.8 },
-  { url: "/services/generative-ai-development", priority: 0.8 },
-  { url: "/services/hire-mobile-application-developers", priority: 0.8 },
-  { url: "/services/hire-android-application-developers", priority: 0.8 },
-  { url: "/services/hire-ios-application-developers", priority: 0.8 },
-  { url: "/services/mobile-app-testing-services", priority: 0.8 },
-  { url: "/services/top-mobile-app-development", priority: 0.8 },
-  // Technologies
-  { url: "/technologies/react-native-app-development", priority: 0.8 },
-  { url: "/technologies/flutter-app-development", priority: 0.8 },
-  { url: "/technologies/cross-platform-app-development", priority: 0.8 },
-  { url: "/technologies/ai-automation-services", priority: 0.8 },
-  // Industries
-  { url: "/industries/food-industry", priority: 0.8 },
-  { url: "/industries/real-estate-app-development", priority: 0.8 },
-  { url: "/industries/healthcare-app-development", priority: 0.8 },
-  { url: "/industries/dating-app-development", priority: 0.8 },
-  { url: "/industries/entertainment-app-development", priority: 0.8 },
-  // Locations
-  { url: "/locations/mobile-app-development-new-york", priority: 0.8 },
-  { url: "/locations/mobile-app-development-california", priority: 0.8 },
-  { url: "/locations/mobile-app-development-seattle", priority: 0.8 },
-  { url: "/locations/mobile-app-development-miami", priority: 0.8 },
-  { url: "/locations/mobile-app-development-tampa", priority: 0.8 },
-  { url: "/locations/mobile-app-development-chicago", priority: 0.8 },
-  { url: "/locations/mobile-app-development-boston", priority: 0.8 },
-  { url: "/locations/mobile-app-development-washington", priority: 0.8 },
-  { url: "/locations/mobile-app-development-charlotte", priority: 0.8 },
-  { url: "/locations/mobile-app-development-texas", priority: 0.8 },
-  // Ecommerce
-  { url: "/ecommerce/shopify-app-development", priority: 0.8 },
-  { url: "/ecommerce/ecommerce-app-development", priority: 0.8 },
-  { url: "/ecommerce/shopify-store-development", priority: 0.8 },
-  { url: "/ecommerce/woo-commerce-development", priority: 0.8 },
-  { url: "/ecommerce/big-commerce-development", priority: 0.8 },
-  { url: "/ecommerce/shopify-integration-development", priority: 0.8 },
-  { url: "/ecommerce/shopify-migration-services", priority: 0.8 },
-  // Legal
-  { url: "/terms-and-conditions", priority: 0.4 },
-  { url: "/privacy-policy", priority: 0.4 },
-  { url: "/cookie-policy", priority: 0.4 },
-];
+export const revalidate = 3600; // Revalidate every hour
 
 export default async function sitemap() {
-  let blogUrls = [];
+  const baseUrl = 'https://dignitestudios.com';
 
-  try {
-    await connectDB();
-    const posts = await BlogPost.find({ status: "published" })
-      .select("slug updatedAt publishedAt")
-      .lean();
+  // Comprehensive static routes (migrated from old public/sitemap.xml)
+  const routes = [
+    '',
+    '/case-studies',
+    '/contact-us',
+    '/services/mobile-app-development',
+    '/services/web-app-development',
+    '/services/progressive-web-app-development',
+    '/services/android-app-development',
+    '/services/ios-app-development',
+    '/services/native-app-development',
+    '/services/mobile-application-support-and-maintenance-services',
+    '/services/mobile-app-consultation',
+    '/services/hybrid-app-development',
+    '/services/generative-ai-development',
+    '/services/hire-mobile-application-developers',
+    '/services/hire-android-application-developers',
+    '/services/hire-ios-application-developers',
+    '/technologies/react-native-app-development',
+    '/technologies/flutter-app-development',
+    '/technologies/cross-platform-app-development',
+    '/technologies/ai-automation-services',
+    '/industries/food-industry',
+    '/industries/real-estate-app-development',
+    '/industries/healthcare-app-development',
+    '/industries/dating-app-development',
+    '/industries/entertainment-app-development',
+    '/locations/mobile-app-development-new-york',
+    '/locations/mobile-app-development-california',
+    '/locations/mobile-app-development-seattle',
+    '/locations/mobile-app-development-miami',
+    '/locations/mobile-app-development-tampa',
+    '/locations/mobile-app-development-chicago',
+    '/locations/mobile-app-development-boston',
+    '/locations/mobile-app-development-washington',
+    '/locations/mobile-app-development-charlotte',
+    '/locations/mobile-app-development-texas',
+    '/ecommerce/shopify-app-development',
+    '/ecommerce/ecommerce-app-development',
+    '/ecommerce/shopify-store-development',
+    '/ecommerce/woo-commerce-development',
+    '/ecommerce/big-commerce-development',
+    '/ecommerce/shopify-integration-development',
+    '/ecommerce/shopify-migration-services',
+    '/about-us',
+    '/case-studies/harmonious-learning',
+    '/case-studies/bioyap',
+    '/case-studies/wing',
+    '/case-studies/home-hero',
+    '/case-studies/crew-roomz',
+    '/case-studies/games-4-fun',
+    '/faqs',
+    '/terms-and-conditions',
+    '/privacy-policy',
+    '/services/mobile-app-testing-services',
+    '/services/top-mobile-app-development',
+    '/blog', // The new blog index
+  ];
 
-    blogUrls = posts.map((post) => ({
-      url: `${WEBSITE_URL}/blogs/${post.slug}`,
-      lastModified: new Date(post.updatedAt || post.publishedAt || Date.now()),
-      changeFrequency: "weekly",
-      priority: 0.8,
-    }));
-  } catch {
-    // If DB is unavailable, return only static pages
-  }
-
-  const staticUrls = STATIC_PAGES.map(({ url, priority = 0.8, changeFrequency = "monthly" }) => ({
-    url: `${WEBSITE_URL}${url}`,
+  const staticSitemap = routes.map((route) => ({
+    url: `${baseUrl}${route}`,
     lastModified: new Date(),
-    changeFrequency,
-    priority,
+    changeFrequency: route === '' ? 'daily' : 'weekly',
+    priority: route === '' ? 1 : 0.8,
   }));
 
-  return [...staticUrls, ...blogUrls];
+  try {
+    await connectToDatabase();
+    
+    // Fetch all published blogs
+    const blogs = await BlogPost.find({ status: 'published' })
+      .select('slug updatedAt')
+      .lean();
+
+    const blogSitemap = blogs.map((blog) => ({
+      url: `${baseUrl}/blog/${blog.slug}`,
+      lastModified: blog.updatedAt || new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    }));
+
+    return [...staticSitemap, ...blogSitemap];
+  } catch (error) {
+    console.error('Failed to generate dynamic blog sitemap:', error);
+    // Fallback to returning just the static routes if DB connection fails
+    return staticSitemap;
+  }
 }

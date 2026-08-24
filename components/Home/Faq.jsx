@@ -9,26 +9,34 @@ import { AnimatePresence, motion } from "framer-motion";
 
 const faqs = [
   {
-    "question": "What’s the usual cost to build an app?",
-    "answer": "We don’t have fixed pricing. Costs vary by project depending on features and timelines. To get an accurate estimate, we recommend contacting us directly."
+    "question": "Why Choose Dignite Studios As Your Mobile App Development Company?",
+    "answer": "Dignite Studios approaches mobile app development from both a technical and business perspective. We begin by understanding what you want the application to achieve, who will use it, and which features are essential. From there, we define an appropriate strategy and keep you involved through regular project updates. Our goal is to give you a clear path rather than simply delivering an application without considering its long-term purpose."
   },
   {
-    "question": "How much time does it usually take in development?",
-    "answer": "We plan realistic timelines using agile development, ensuring timely feature delivery while maintaining security and overall project quality."
+    "question": "What Mobile App Development Services Do You Offer?",
+    "answer": "As a leading mobile app development firm, we offer Android, iOS, cross-platform, web app, MVP development, UI/UX design, app testing, and ongoing maintenance and support. We can also help you enhance an existing application by introducing new functionality, improving its performance, or integrating additional services. If you're still validating your concept, our MVP services can help you test the core idea before moving toward a larger product."
   },
   {
-    "question": "What engagement models are you offering currently?",
-    "answer": "We currently offer flexible engagement options, including dedicated teams and hourly support, helping startups access the right resources while minimizing risk."
+    "question": "Which Industries Do You Develop Mobile Apps For?",
+    "answer": "Dignite Studios develops mobile applications for industries including healthcare, ecommerce, real estate, food delivery, travel, education, fintech, and social networking. We don't approach every project in the same way. Instead, we consider the workflows, audiences, and operational requirements specific to the industry so the resulting application supports the way your business actually operates."
   },
   {
-    "question": "What’s the strategy to follow NDAs and privacy?",
-    "answer": "Our team strictly follows NDAs and data privacy best practices, ensuring confidentiality and secure workflows aligned with industry standards."
+    "question": "Can Dignite Studios Help Validate My App Idea Before Development Begins?",
+    "answer": "Yes. We can help you assess your concept before full development begins. Early validation can reveal who your target users are, which problems your app should solve, and which features deserve priority. We can support this stage through market research, product planning, feature prioritization, and MVP strategy, helping you make better decisions before investing heavily in development."
   },
   {
-    "question": "What are your technical expertise?",
-    "answer": "We specialize in ecommerce mobile app development, mobile app maintenance and support, and building enterprise-level applications."
+    "question": "Can You Build an App Similar to An Existing App?",
+    "answer": "Yes. If an existing application has features or functionality that inspire your idea, the developers at our mobile application development firm can develop a new application based on your own requirements. We first evaluate the functionality you need, identify opportunities for improvement, and then create a plan around your business model and target audience. The result is a custom product rather than a direct copy of another application."
+  },
+  {
+    "question": "Which Technologies Do You Use For Mobile App Development?",
+    "answer": "We use technologies based on the requirements of each application. For Android, our stack includes Kotlin and Java, while Flutter and React Native are used for cross-platform development. For web interfaces, we work with technologies such as React.js, Next.js, Vue.js, and Angular. Depending on the project, we also use MySQL, PostgreSQL, MongoDB, Firebase, AWS, Microsoft Azure, and Google Cloud for data management, backend infrastructure, and cloud services."
+  },
+  {
+    "question": "Do You Provide App Maintenance and Support After Launch?",
+    "answer": "Yes. We provide post-launch support to help keep your application stable, secure, and up to date. Our maintenance services can include bug fixes, performance optimization, security updates, feature enhancements, monitoring, and third-party integrations. As your product evolves, we can also help introduce functionality based on changing business requirements and user feedback."
   }
-]
+];
 
 const Faq = () => {
   const { palette, theme } = useContext(GlobalContext);
@@ -45,7 +53,7 @@ const Faq = () => {
     >
       <div className="w-full flex flex-col gap-3 justify-start items-center">
         <h2 className="capitalize font-extrabold md:w-[70%] text-center mx-auto text-4xl lg:text-5xl xl:text-[58px] tracking-tighter lg:font-bold lg:mb-8">
-          Frequently asked <span className="text-[#F15C20]">questions</span>
+          Commonly Asked Questions About Mobile App Development Agency
         </h2>
 
         <div className="w-full lg:w-[100%]">
@@ -54,7 +62,7 @@ const Faq = () => {
               key={idx}
               onClick={() => handleAccordionClick(idx)}
               className={`flex flex-col w-full mb-4 py-4 lg:py-14 rounded-l-2xl md:rounded-l-full   cursor-pointer ${
-                theme === "dark" ? "text-[#e7e7e7]" : "text-[#7D7D7D]"
+                theme === "dark" ? "text-[#e7e7e7]" : "text-[#737373]"
               }  ${
                 openAccordion === idx
                   ? "bg-[#F15C20] text-white"

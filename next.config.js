@@ -1,32 +1,27 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  async redirects() {
-    return [
-      {
-        source: "/blog",
-        destination: "/blogs",
-        permanent: true,
-      },
-      {
-        source: "/blog/:slug",
-        destination: "/blogs/:slug",
-        permanent: true,
-      },
-    ];
-  },
   images: {
+    // Enable Next.js built-in image optimization to improve LCP/FCP.
+    // Images served from /public will be optimized automatically.
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'res.cloudinary.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'flagcdn.com',
+      },
+    ],
     formats: ['image/webp'],
     deviceSizes: [640, 750, 828, 1080, 1200, 1920],
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
-    minimumCacheTTL: 60,
+    // One minute meant the optimizer re-encoded images for almost every
+    // visitor. The URLs are content-hashed by the build id, so a long TTL is
+    // safe — a changed image gets a new URL.
+    minimumCacheTTL: 31536000,
     dangerouslyAllowSVG: true,
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "res.cloudinary.com",
-      },
-    ],
   },
   compiler: {
     removeConsole: process.env.NODE_ENV === "production",

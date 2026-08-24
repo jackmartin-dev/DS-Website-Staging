@@ -62,7 +62,7 @@ const ServicesNavbar = ({ setIsOpen }) => {
           <span>Services</span>
           <IoIosArrowDown className="text-md" />
           <div
-            className={`w-72 h-auto p-6 z-20 rounded-2xl text-md scale-0 transition-all duration-150 group-hover:scale-100 flex  flex-col gap-2 justify-start items-start absolute top-full ${
+            className={`w-72 h-auto p-6 z-20 rounded-2xl text-md scale-0 transition duration-150 group-hover:scale-100 flex  flex-col gap-2 justify-start items-start absolute top-full ${
               theme == "dark"
                 ? "shadow-[0_3px_10px_rgb(230,230,230,0.2)]"
                 : "shadow-[0_3px_10px_rgb(0,0,0,0.2)]"
@@ -82,7 +82,7 @@ const ServicesNavbar = ({ setIsOpen }) => {
               Mobile App Design Services
             </Link>
             <Link
-              href="/services/mobile-app-consulting-services"
+              href="/services/mobile-app-consultation"
               className={`hover:text-orange-600 `}
             >
               Mobile App Consulting Services
@@ -94,13 +94,13 @@ const ServicesNavbar = ({ setIsOpen }) => {
               Mobile App Testing Services
             </Link>
             <Link
-              href="/services/android-app-development-services"
+              href="/services/android-app-development"
               className={`hover:text-orange-600 `}
             >
               Android App Development Services
             </Link>
             <Link
-              href="/services/ios-app-development-services"
+              href="/services/ios-app-development"
               className={`hover:text-orange-600 `}
             >
               IOS App Development Services
@@ -119,19 +119,19 @@ const ServicesNavbar = ({ setIsOpen }) => {
               PWA Development Services
             </Link>
             <Link
-              href="/services/hire-mobile-app-developers"
+              href="/services/hire-mobile-application-developers"
               className={`hover:text-orange-600 `}
             >
               Hire Mobile App Developers
             </Link>
             <Link
-              href="/services/hire-android-app-developers"
+              href="/services/hire-android-application-developers"
               className={`hover:text-orange-600 `}
             >
               Hire Android App Developers
             </Link>
             <Link
-              href="/services/hire-ios-app-developers"
+              href="/services/hire-ios-application-developers"
               className={`hover:text-orange-600 `}
             >
               Hire iOS App Developers
@@ -165,10 +165,10 @@ const ServicesNavbar = ({ setIsOpen }) => {
           onClick={() => setTheme(theme == "dark" ? "light" : "dark")}
           className={`${
             theme == "light" ? "bg-[#00ACFF]/[0.18]" : "bg-[#A9A1D7]/[0.18]"
-          } rounded-full transition-all duration-300 w-[50px] lg:w-[70px] h-[30px] lg:h-[37.5px] p-[4px] flex justify-start items-center`}
+          } rounded-full transition duration-300 w-[50px] lg:w-[70px] h-[30px] lg:h-[37.5px] p-[4px] flex justify-start items-center`}
         >
           <span
-            className={`h-6 w-6 lg:h-8 lg:w-8 text-xl text-white transition-all duration-300 rounded-full flex items-center justify-center ${
+            className={`h-6 w-6 lg:h-8 lg:w-8 text-xl text-white transition duration-300 rounded-full flex items-center justify-center ${
               theme == "light"
                 ? "translate-x-0 bg-[#00ACFF]"
                 : "translate-x-[calc(100%-28%)] lg:translate-x-[calc(100%-3%)] bg-[#342A6D]"

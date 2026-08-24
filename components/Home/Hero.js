@@ -152,26 +152,26 @@ const Hero = () => {
       </motion.div>
       <div className="relative overflow-hidden z-40 text-white gap-5 flex flex-col items-center justify-center h-full lg:w-[50%] w-[80%] text-center mx-auto">
         <h1 className="text-[40px] leading-[40px] md:text-[60px] md:leading-[60px] capitalize font-semibold tracking-tighter">
-          Your Technical Co-Pilot: Expert Startup App Development Company
+          Your Next Big Move Starts with the Right Mobile App Development Company
         </h1>
         <p className="text-[16px] md:text-[20px]">
-          We are a{" "}
-          <Link href="/" className="text-[#F15C20]">
-            startup app development company
+          We design custom mobile apps at our{" "}
+          <Link href="/services/mobile-app-development" className="text-[#F15C20]">
+            mobile app development company
           </Link>{" "}
-          that helps startups create scalable apps that attract users and
-          generate measurable revenue.
+          for businesses that want to launch new products or simply just want to improve their customer’s experience. We create smooth user experiences by handling every phase seamlessly.
         </p>
         <div className="flex items-center group justify-start pt-4">
           <Link
             href="/contact-us"
-            className="bg-[#F15C20] group-hover:bg-white group-hover:text-[#F15C20] text-white text-sm px-7 py-3 rounded-full transition-colors"
+            className="bg-[#F15C20] group-hover:bg-white group-hover:text-[#F15C20] text-white text-sm px-7 h-14 flex justify-center items-center py-3 rounded-full transition-colors"
           >
             Let's Discuss Your Idea
           </Link>
           <Link
             href="/contact-us"
-            className="bg-[#F15C20] group-hover:bg-white group-hover:text-[#F15C20] text-white w-11 h-11 rounded-full flex items-center justify-center transition-colors text-lg"
+            aria-label="Contact Us"
+            className="bg-[#F15C20] group-hover:bg-white group-hover:text-[#F15C20] text-white w-14 h-14 rounded-full flex items-center justify-center transition-colors text-2xl border-l border-white/20"
           >
             <MdArrowOutward />
           </Link>
@@ -189,6 +189,7 @@ const Hero = () => {
                 alt="Client Partner Logo"
                 width={100}
                 height={64}
+                style={{ width: "100px", height: "64px" }}
                 className="object-contain"
               />
             </div>

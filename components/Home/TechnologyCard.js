@@ -16,16 +16,16 @@ const TechnologyCard = ({ technology }) => {
         setImage(technology?.gray);
         disableMouseCursor();
       }}
-      className={`h-[88px] w-[98px] flip-vertical-left rounded-[20px] transition-all duration-300 flex items-center justify-center ${
+      className={`h-[88px] w-[98px] flip-vertical-left rounded-[20px] transition duration-300 flex items-center justify-center ${
         theme == "dark" ? "bg-[#e7e7e7]/[0.2]" : "bg-[#e7e7e7]/[0.2]"
       } p-6`}
     >
-      <img
-        //width={98}
+      <Image
+        width={98}
         height={88}
-        src={image}
-        alt={technology?.alt}
-        className="md:h-auto"
+        src={image || "/placeholder.webp"}
+        alt={technology?.alt || "Technology"}
+        className="md:h-auto object-contain"
       />
     </div>
   );

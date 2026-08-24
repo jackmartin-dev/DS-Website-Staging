@@ -211,18 +211,17 @@ const TechTools = () => {
     >
       <div className="max-w-7xl mx-auto text-center px-4">
         <h2 className="text-4xl md:text-7xl leading-[42px] tracking-tighter lg:leading-[1.1] font-bold mb-6">
-          The Tech Behind Secure Mobile Application
-          <span className="text-[#F15C20]"> Development</span>
+          Our Go to Stack for App Development
         </h2>
         <p className="font-extralight mx-auto mb-16 text-lg">
-       The goal is to build secure apps. Whether it’s mobile application design and development, or we’re building enterprise mobile app solutions. 
+          The technology we use depends on the requirements of each project. We evaluate your requirements, scalability expectations, performance needs and development goals before selecting the frameworks and platforms that fit the project.
         </p>
         <div className="flex flex-wrap justify-center gap-2 mb-16 bg-transparent lg:bg-black/50 p-1.5 rounded-full w-fit mx-auto lg:border lg:border-gray-800 backdrop-blur-sm">
           {categories.map((cat) => (
             <button
               key={cat}
               onClick={() => setActiveTab(cat)}
-              className={`px-4 md:px-8 py-2.5 rounded-full text-sm font-bold transition-all duration-300 ${
+              className={`px-4 md:px-8 py-2.5 rounded-full text-sm font-bold transition duration-300 ${
                 activeTab === cat
                   ? "bg-[#F15C20] text-white shadow-[0_0_20px_rgba(241,92,32,0.4)]"
                   : "text-gray-400 hover:text-white"
@@ -288,13 +287,13 @@ const TechCard = ({ tech }) => {
       onClick={() => tech.description && setIsFlipped(!isFlipped)}
     >
       <motion.div
-        className="w-full h-full relative preserve-3d transition-all duration-75"
+        className="w-full h-full relative preserve-3d transition duration-75"
         animate={{ rotateY: isFlipped ? 180 : 0 }}
       >
         {/* Front */}
         <div className="absolute inset-0 backface-hidden bg-white rounded-lg p-8 flex flex-col items-center justify-center border border-gray-100 shadow-sm">
           <div className="w-24 h-24 bg-[#F15C20] rounded-full flex items-center justify-center text-6xl text-white mb-6 shadow-lg">
-            {tech.icon}
+            {React.cloneElement(tech.icon, { "aria-label": tech.name || "technology icon", title: tech.name || "technology icon" })}
           </div>
           <h3 className="text-lg font-medium text-[#212121] uppercase tracking-tight">
             {tech.name}

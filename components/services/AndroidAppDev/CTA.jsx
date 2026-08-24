@@ -6,16 +6,16 @@ import Link from "next/link";
 
 const CTA = () => {
   return (
-    <div className="w-[95%] h-[550px] lg:w-[80%] text-black md:text-white md:bg-[url('/services/android-app/s-cta.webp')] bg-contain bg-no-repeat bg-center transition-all ease-linear relative 2xl:px-40 md:px-28 px-10 md:my-0 md:py-14 mx-auto overflow-hidden flex justify-center items-center">
+    <div className="w-[95%] h-[550px] lg:w-[80%] text-black md:text-white md:bg-[url('/services/android-app/s-cta.webp')] bg-contain bg-no-repeat bg-center transition ease-linear relative 2xl:px-40 md:px-28 px-10 md:my-0 md:py-14 mx-auto overflow-hidden flex justify-center items-center">
       {/* <img src={"/services/mobile-app/s-cta.webp"} alt="img" width={800} height={800} className="absolute top-0 scale-105 md:block hidden left-0 w-full h-full object-contain z-10" /> */}
       <div className="flex  items-center justify-start relative z-20">
       
         <div className="w-full lg:w-[50%] ">
           <h2 className="text-4xl capitalize font-bold mb-4">
-           Build Your Next Android App with Experts
+           Ready to Build Your Android Application? 
           </h2>
           <p>
-    Bring your idea to Dignite Studios today and have our experts build your custom Android app. We build apps that engage users and grow your business so you stand out in the Play Store. Let our team turn your idea into a reality.
+  Have an app idea ready to bring to life? We provide Android app development services. These services help businesses make apps that are scalable, secure, and easy to use. Share your goals with our experts and get the right strategy, timeline and development plan for your project.
           </p>
           <Link
             href="/contact-us"
@@ -25,7 +25,7 @@ const CTA = () => {
               type="submit"
               className="bg-[#F15C20] border border-[#F15C20]  group-hover:bg-white group-hover:border group-hover:border-[#F15C20] group-hover:text-[#F15C20] text-white text-sm px-7 py-3 rounded-full transition-colors"
             >
-             Launch Your Android App Today
+            Request Android App Development Quote
             </button>
             <button
               type="submit"

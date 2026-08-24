@@ -1,3 +1,4 @@
+import Image from "next/image";
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay } from "swiper/modules";
@@ -5,28 +6,28 @@ import { MdArrowOutward } from "react-icons/md";
 import Link from "next/link";
 const bs = [
   {
-    title: "100% Custom App Development",
-    desc: "Every app is built from scratch, for startups and enterprise mobile app solutions. ",
+    title: "Prioritizing Strategy",
+    desc: "We analyze your objectives and technical considerations before the development stage begins. This analysis helps us understand the right product scope and establish a development direction.",
   },
   {
-    title: "Experienced Mobile and Web Developers",
-    desc: "Skilled engineers at Dignite Studios ensure you get clean code and an amazing user experience across all platforms.",
+    title: "Experienced Mobile App Developers",
+    desc: "Our mobile app developers have worked with startups and established brands across different industries. That experience allows us to approach technical challenges with practical understanding.",
   },
   {
-    title: "Fast MVP Development",
-    desc: "Dignite is known for launching MVPs quickly to validate ideas and gather feedback.  Without compromising quality.",
+    title: "User Centered UI UX Design",
+    desc: "We design interfaces for how people actually use an application. Clear navigation and purposeful interactions make it much easier for users to find what they need.",
   },
   {
-    title: "Dedicated Startup-Focused Teams",
-    desc: "You need to work with a startup app development company that understands startup challenges and thinks like a partner.",
+    title: "Transparent Communication",
+    desc: "When you’re building a product, you should always know where your project stands. So we operate through regular updates, milestone reviews and discussions around important project decisions.",
   },
   {
-    title: "Flexible Engagement Models",
-    desc: "The models adapt to your needs and budget. Which means giving you full control without fixed contracts..",
+    title: "Long Term Maintenance",
+    desc: "We stay available after release to address technical issues, introduce improvements and make updates as your users, market and business requirements evolve.",
   },
   {
-    title: "Transparent, Agile Process",
-    desc: "We follow a transparent, agile workflow, trusted by the best mobile app development agencies worldwide for predictable results.",
+    title: "The App Development Process",
+    desc: "The mobile app development workflow we follow integrates strategy, design, development, testing and launch into a properly structured process. Every stage we follow has a clear purpose, giving you opportunities to review progress, provide feedback and make adjustments before the next stage begins.",
   },
 ];
 
@@ -84,13 +85,10 @@ const Bussiness = ({ cta, ctaHeader, ctaPara, ctaBtn }) => {
         <div className="w-full  grid-cols-1 md:grid hidden justify-start items-start pt-28 ">
           <div className="flex relative z-20  w-[90%] md:max-w-7xl flex-col text-center mx-auto items-center">
             <h2 className="text-4xl capitalize leading-10 text-white tracking-tighter md:text-7xl font-bold ">
-              Why We’re The Best Mobile App Development Agency for{" "}
-              <span className="text-[#F15C20]">Startups</span>{" "}
+              Here's What Makes Dignite Studios Different
             </h2>
             <p className="text-lg my-6 text-white ">
-              We help startups build secure and scalable apps. We’re known for
-              our <Link target='_blank' href="/services/mobile-app-development" className="text-[#F15C20] ">secure mobile application development</Link>, custom solutions, and
-              hands-on collaboration.
+              To build a strong mobile app, you require more than just good code. You need a mobile app development company that can understand the problem behind the product and make practical decisions accordingly. We merge product thinking, thoughtful design and dependable development that help us develop applications with a clear purpose.
             </p>
           </div>
 
@@ -101,11 +99,11 @@ const Bussiness = ({ cta, ctaHeader, ctaPara, ctaBtn }) => {
                   key={index}
                   className="mb-8 relative z-50 w-[379px] h-[390px]"
                 >
-                  <img
+                  <Image
                     src={`/location/mobile-california/${icons[index].icon}`}
                     alt={icons[index].icon}
                     className=" "
-                  />
+                   width={379} height={388} />
                   <div className="absolute top-0 px-12 py-10">
                     <h3 className="text-lg font-bold text-white ">
                       {item.title}
@@ -168,8 +166,8 @@ const Bussiness = ({ cta, ctaHeader, ctaPara, ctaBtn }) => {
               </div>
 
               <div className="absolute top-1/2 left-[50%] -translate-x-1/2 -translate-y-1/2">
-                <img
-                  src="/location/mobile-california/icons/logo.webp"
+                <Image
+                  src="/location/mobile-california/icons/logo.webp" width={354} height={354}
                   alt="logo"
                 />
               </div>
@@ -180,11 +178,11 @@ const Bussiness = ({ cta, ctaHeader, ctaPara, ctaBtn }) => {
                   key={index}
                   className="mb-8 relative z-50 w-[379px] h-[390px]"
                 >
-                  <img
+                  <Image
                     src={`/location/mobile-california/${icons[index + 3].icon}`}
                     alt={icons[index + 3].icon}
                     className=" "
-                  />
+                   width={379} height={388} />
                   <div className="absolute top-0 px-12 py-10">
                     <h3 className="text-lg font-bold text-white ">
                       {item.title}
@@ -203,13 +201,10 @@ const Bussiness = ({ cta, ctaHeader, ctaPara, ctaBtn }) => {
           {/* Header */}
           <div className="text-center max-w-xl mx-auto mb-14">
                <h2 className="text-4xl capitalize leading-10 text-white tracking-tighter md:text-7xl font-bold ">
-              Why We’re The Best Mobile App Development Agency for{" "}
-              <span className="text-[#F15C20]">Startups</span>{" "}
+              Here's What Makes Dignite Studios Different
             </h2>
                 <p className="text-lg my-6 text-white ">
-              We help startups build secure and scalable apps. We’re known for
-              our <Link target='_blank' href="/services/mobile-app-development" className="text-[#F15C20] ">secure mobile application development</Link>, custom solutions, and
-              hands-on collaboration.
+              To build a strong mobile app, you require more than just good code. You need a mobile app development company that can understand the problem behind the product and make practical decisions accordingly. We merge product thinking, thoughtful design and dependable development that help us develop applications with a clear purpose.
             </p>
           </div>
 
@@ -246,11 +241,11 @@ const Bussiness = ({ cta, ctaHeader, ctaPara, ctaBtn }) => {
               {bs.map((item, index) => (
                 <SwiperSlide key={index}>
                   <div className="relative w-[350px] mx-auto">
-                    <img
+                    <Image
                       src={`/location/mobile-california/${icons[index].icon}`}
                       alt={icons[index].icon}
                       className="w-[350px] h-full object-contain"
-                    />
+                     width={379} height={388} />
                     <div className="absolute top-0 left-0 w-full h-full px-12 py-8 flex flex-col justify-start text-start">
                       <h3 className="text-base font-bold text-white mb-3">
                         {item.title}

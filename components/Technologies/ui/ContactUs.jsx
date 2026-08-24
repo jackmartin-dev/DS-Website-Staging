@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import React, { useState } from "react";
 import { MdArrowOutward } from "react-icons/md";
 import PhoneInput from "react-phone-input-2";
@@ -82,7 +83,7 @@ const ContactUs = ({ pathname, header, img, header2, para, btn }) => {
   return (
     <div className="w-full bg-[#0A0A0A] pt-24 sm:pt-32 [clip-path:ellipse(250%_100%_at_50%_100%)] md:[clip-path:ellipse(120%_100%_at_50%_100%)] relative grid grid-cols-1 pb-44 overflow-hidden md:py-32">
       <div className="flex justify-center w-[80%] mx-auto lg:justify-between items-center">
-        <img src={"/location/contact-crnr.webp"} alt="Contact Us" className="absolute right-0  lg:block hidden bottom-0 object-contain" />
+        <Image src="/location/contact-crnr.webp" alt="Contact Us" width={601} height={734} className="absolute right-0  lg:block hidden bottom-0 object-contain" />
         <div className="lg:w-[50%] pb-20">
           <h2 className="text-4xl text-white font-bold">{header}</h2>
           <h2 className="text-4xl font-bold text-[#F15C20] mb-4">{header2}</h2>
@@ -92,16 +93,17 @@ const ContactUs = ({ pathname, header, img, header2, para, btn }) => {
             {/* Full Name */}
             <div className="relative">
               <input
+                id="name"
                 type="text"
                 value={name}
                 onChange={handleChange(setName, "name")}
                 className={`peer w-full rounded-xl border ${errors.name ? "border-red-500" : "border-white"} bg-transparent px-4 py-3 text-white focus:outline-none`}
                 placeholder=" "
               />
-              <label   className="
+              <label htmlFor="name" htmlFor="name"   className="
     pointer-events-none absolute left-4 
     bg-[#0A0A0A] px-1 text-sm text-white 
-    transition-all duration-150
+    transition duration-150
     
 
     top-3 
@@ -121,17 +123,18 @@ const ContactUs = ({ pathname, header, img, header2, para, btn }) => {
             {/* Email */}
             <div className="relative">
               <input
+                id="email"
                 type="email"
                 value={email}
                 onChange={handleChange(setEmail, "email")}
                 className={`peer w-full rounded-xl border ${errors.email ? "border-red-500" : "border-white"} bg-transparent px-4 py-3 text-white focus:outline-none`}
                 placeholder=" "
               />
-              <label
+              <label htmlFor="email"
                 className="
     pointer-events-none absolute left-4 
     bg-[#0A0A0A] px-1 text-sm text-white 
-    transition-all duration-150
+    transition duration-150
     
 
     top-3 
@@ -197,18 +200,18 @@ const ContactUs = ({ pathname, header, img, header2, para, btn }) => {
 
             {/* Message */}
             <div className="relative">
-              <textarea
+              <textarea id="message"
                 rows="4"
                 value={message}
                 onChange={handleChange(setMessage, "message")}
                 className={`peer w-full rounded-xl border ${errors.message ? "border-red-500" : "border-white"} bg-transparent px-4 py-3 text-white focus:outline-none resize-none`}
                 placeholder=" "
               />
-              <label
+              <label htmlFor="message"
                 className="
     pointer-events-none absolute left-4 
     bg-[#0A0A0A] px-1 text-sm text-white 
-    transition-all duration-150
+    transition duration-150
     
 
     top-3 
@@ -234,7 +237,7 @@ const ContactUs = ({ pathname, header, img, header2, para, btn }) => {
               >
                 {btn}
               </button>
-              <button
+              <button aria-label="Submit"
                 type="submit"
                 className="bg-[#F15C20] group-hover:bg-white group-hover:text-[#F15C20] text-white w-11 h-11 rounded-full flex items-center justify-center transition-colors text-lg border-l border-white/20"
               >

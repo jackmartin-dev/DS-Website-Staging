@@ -11,7 +11,7 @@ const challenges = [
         Building a scalable system that translates game requirements into simple
         hardware recommendations, FPS predictions, compatibility checks, fluent
         UX, and admin AI logic for{" "}
-        <Link className="underline" href="/services/web-application-development-services">
+        <Link className="underline" href="/services/web-app-development">
           Web Development Services
         </Link>
         .
@@ -23,7 +23,7 @@ const challenges = [
       <>
         Developing a reliable system that reads game requirements and converts
         them into clear hardware recommendations for a smooth{" "}
-        <Link className="underline" href="/services/pwa-development-services">
+        <Link className="underline" href="/services/progressive-web-app-development">
           PWA Development Services
         </Link>{" "}
         experience.
@@ -92,7 +92,7 @@ Problems
 </h2>
 <div className="flex gap-5 flex-wrap justify-center px-12" >
      {challenges.map((challenge, index) => (
-      <div key={index} className="relative rounded-[75px] transition-all ease-linear hover:text-white hover:bg-[#FB3747] w-[350px] text-sm">
+      <div key={index} className="relative rounded-[75px] transition ease-linear hover:text-white hover:bg-[#FB3747] w-[350px] text-sm">
         <img src="/gamesfun/chall.webp" alt="Challenges Chall" />
         <p className="absolute top-[50%] translate-y-[-50%] text-center p-2 ">{challenge.content}</p>
       </div>
@@ -109,7 +109,7 @@ Problems
 </h2>
 <div className="flex gap-5 flex-wrap justify-center px-12" >
      {solutions.map((solution, index) => (
-      <div key={index} className="relative rounded-[75px] transition-all ease-linear hover:text-white hover:bg-[#1ABF9A] w-[350px] text-sm">
+      <div key={index} className="relative rounded-[75px] transition ease-linear hover:text-white hover:bg-[#1ABF9A] w-[350px] text-sm">
         <img src="/gamesfun/sol.webp" alt="Challenges Sol" />
         <p className="absolute top-[50%] translate-y-[-50%] text-center p-2 ">{solution}</p>
       </div>
